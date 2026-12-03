@@ -1,662 +1,1270 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Felipe Matheus — Software Engineer & Systems Analyst</title>
-  <meta name="description" content="Engenheiro de Computação (UFMS). Software Engineer com sólida atuação em desenvolvimento mobile (Flutter/Kotlin), front-end corporativo (Vue.js/TypeScript), backend em Java/SQL e sistemas offline-first.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+  <title>Felipe Laurindo — Software Engineer &amp; Independent Product Studio</title>
+  <meta name="description" content="Computer Engineer (UFMS) with 4+ years in production building enterprise ERPs (Java, SQL, React), R&amp;D micro-frontends (Vue, Node.js), and offline-first mobile apps (Flutter, Kotlin).">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2218%22 fill=%22%23091418%22/><text x=%2250%25%22 y=%2268%25%22 text-anchor=%22middle%22 font-family=%22sans-serif%22 font-weight=%22800%22 font-size=%2252%22 fill=%22%238cc094%22>FL</text></svg>">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Felipe Matheus — Software Engineer & Systems Analyst">
-  <meta property="og:description" content="Engenheiro de Computação (UFMS). Mobile (Flutter/Kotlin), Front-End (Vue/TypeScript), Backend Java e arquiteturas offline-first com produtos em produção.">
-  <meta property="og:image" content="https://felipematheuslo.github.io/assets/felipe-matheus.png">
+  <meta property="og:title" content="Felipe Laurindo — Software Engineer &amp; Independent Product Studio">
+  <meta property="og:description" content="Enterprise Full-Stack Engineering (Java, SQL, React, Vue) &amp; Live Shipped Products (Flutter, Kotlin, Offline-First AgTech &amp; SaaS).">
+  <meta property="og:image" content="https://felipematheuslo.github.io/assets/felipe-matheus.jpg">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://felipematheuslo.github.io/">
 
   <link rel="stylesheet" href="./assets/portfolio.css">
+  <script>
+    (function () {
+      var savedLang = localStorage.getItem('portfolio_lang');
+      var browserLang = (navigator.language || '').toLowerCase().startsWith('pt') ? 'pt' : 'en';
+      var initialLang = savedLang === 'pt' || savedLang === 'en' ? savedLang : 'en';
+      if (!savedLang && browserLang === 'pt') initialLang = 'en';
+      document.documentElement.setAttribute('data-lang', initialLang);
+      document.documentElement.setAttribute('lang', initialLang === 'pt' ? 'pt-BR' : 'en');
+    })();
+  </script>
 </head>
 <body>
-
-  <div class="site-container">
-
-    <!-- ====================================================================
-         HEADER EXECUTIVO
-         ==================================================================== -->
-    <header class="site-header">
-      <div class="profile-summary">
-        <img src="./assets/felipe-matheus.png" alt="Felipe Matheus" class="profile-avatar">
-        <div class="profile-text">
-          <span class="profile-name">Felipe Matheus Laurindo de Oliveira</span>
-          <span class="profile-headline">Software Engineer & Systems Analyst</span>
-          <span class="profile-location">João Pessoa, PB · Disponível para atuação 100% Remota</span>
-        </div>
-      </div>
-
-      <div class="header-controls">
-        <button id="themeToggleBtn" class="theme-button" aria-label="Alternar tema claro/escuro" title="Alternar tema">
-          <svg id="sunIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;">
-            <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
-          </svg>
-          <svg id="moonIcon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-          </svg>
-        </button>
-      </div>
-    </header>
-
-    <!-- ====================================================================
-         HERO / INTRODUÇÃO
-         ==================================================================== -->
-    <section class="hero-block">
-      <div class="status-pill">
-        <span class="status-dot"></span>
-        <span>Aberto a oportunidades remotas & contratações globais</span>
-      </div>
-
-      <h1 class="hero-statement">
-        Engenharia de software ponta a ponta: interfaces de alta performance e sistemas resilientes.
-      </h1>
-
-      <p class="hero-lead">
-        Sou Engenheiro de Computação graduado pela <strong>Universidade Federal de Mato Grosso do Sul (UFMS)</strong>. Atuo no desenvolvimento de <strong>aplicativos móveis multiplataforma (Flutter, Kotlin)</strong>, <strong>interfaces web ricas em dados (Vue.js, TypeScript)</strong> e <strong>serviços corporativos de backend em Java e SQL</strong>, com forte foco em arquiteturas offline-first e experiência do usuário (UX).
-      </p>
-
-      <p class="hero-lead">
-        Na <strong>Redesoft</strong>, atuo na sustentação e evolução do ERP B2Click (utilizado em mais de 200 postos de combustível no Brasil), sendo o responsável técnico pelo Módulo de Compras (adotado pela alta diretoria de redes clientes com ~200 filiais), rotinas de conciliação financeira de cartões (Cielo, Rede, Getnet) e interface técnica contínua entre Product Owners e equipe de desenvolvimento. Em paralelo, mantenho uma esteira ativa de produtos próprios publicados na Google Play Store com tração orgânica comprovada (+140k views em post viral no LinkedIn).
-      </p>
-
-      <div class="hero-contact-bar">
-        <a href="https://www.linkedin.com/in/felipe-laurindo" target="_blank" rel="noopener noreferrer" class="btn-contact highlight">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.64a1.66 1.66 0 1 0 0 3.32 1.66 1.66 0 0 0 0-3.32Z"/>
-          </svg>
-          <span>LinkedIn</span>
-        </a>
-
-        <a href="https://github.com/felipematheuslo" target="_blank" rel="noopener noreferrer" class="btn-contact">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
-            <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
-          </svg>
-          <span>GitHub</span>
-        </a>
-
-        <a href="https://wa.me/5567992391778" target="_blank" rel="noopener noreferrer" class="btn-contact">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-          </svg>
-          <span>(67) 99239-1778</span>
-        </a>
-
-        <button onclick="copyEmailAddress()" class="btn-contact" id="btnCopyEmail" title="Clique para copiar">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect width="20" height="16" x="2" y="4" rx="2"/>
-            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-          </svg>
-          <span>felipe.m.laurindo@gmail.com</span>
-        </button>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         PROJETOS & APLICATIVOS (COM FILTRO DINÂMICO)
-         ==================================================================== -->
-    <section class="section-area">
-      <div class="section-title-row">
-        <h2 class="section-heading">Produtos & Aplicativos em Produção</h2>
-        <span class="section-counter">4 projetos autorais ativos</span>
-      </div>
-
-      <div class="project-filters">
-        <button class="filter-btn active" data-filter="all">Todos (4)</button>
-        <button class="filter-btn" data-filter="mobile">Mobile (Flutter & Android)</button>
-        <button class="filter-btn" data-filter="agrotech">AgroTech & Offline-First</button>
-        <button class="filter-btn" data-filter="web">Web SaaS</button>
-      </div>
-
-      <div class="projects-list">
-
-        <!-- 1. Mamão com Açúcar -->
-        <article class="project-card" data-category="mobile web">
-          <div class="project-card-header">
-            <div class="project-brand-box">
-              <img src="./assets/mascot.png" alt="Mascote Mamão com Açúcar" class="project-app-icon">
-              <div class="project-titles">
-                <h3 class="project-app-name">Mamão com Açúcar</h3>
-                <span class="project-tagline">Mapeamento Geoespacial Botânico Colaborativo</span>
-              </div>
-            </div>
-            <span class="platform-pill">Google Play v2.0.0 & Web</span>
-          </div>
-
-          <p class="project-body-text">
-            Aplicativo colaborativo para localização, catálogo e monitoramento do ciclo de maturação de árvores frutíferas em logradouros públicos. Reescrito do zero em <strong>Flutter (Dart) com motor gráfico Impeller</strong>, aposentando bases legadas separadas em prol de um único repositório unificado com paridade total de recursos.
-          </p>
-
-          <ul class="project-bullets">
-            <li><strong>Engine Gráfica & Mapas a 60 FPS:</strong> Renderização com tile caching offline via <code>flutter_map</code> 8 (OpenStreetMap e Satélite Esri), clustering dinâmico e cálculo de proximidade geodésica pela Fórmula de Haversine.</li>
-            <li><strong>Guia Botânico & Gamificação:</strong> Catálogo estruturado com 71 espécies nativas por biomas brasileiros, Welcome Screen estilo Duolingo, insígnias de conquistas e isolamento adaptativo de geolocalização no navegador.</li>
-            <li><strong>Tração & Validação:</strong> Post técnico viralizando no LinkedIn com <strong>mais de 140.000 visualizações orgânicas</strong> e usuários cadastrando centenas de árvores em diversas cidades.</li>
-          </ul>
-
-          <div class="project-footer">
-            <div class="tech-tags-cloud">
-              <span class="tag-badge">Flutter 3</span>
-              <span class="tag-badge">Dart</span>
-              <span class="tag-badge">Riverpod</span>
-              <span class="tag-badge">OpenStreetMap</span>
-              <span class="tag-badge">Firebase Auth & Firestore</span>
-              <span class="tag-badge">Impeller Engine</span>
-            </div>
-
-            <div class="project-cta-links">
-              <a href="https://play.google.com/store/apps/details?id=com.felipelaurindo.mamaocomacucar" target="_blank" rel="noopener noreferrer" class="cta-link">
-                <span>Google Play Store</span>
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
-              </a>
-              <a href="https://mamaocomacucar.vercel.app/" target="_blank" rel="noopener noreferrer" class="cta-link">
-                <span>Acessar Web</span>
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
-              </a>
-              <a href="https://www.linkedin.com/posts/felipe-laurindo_tem-um-p%C3%A9-de-pitanga-carregado-a-duas-esquinas-ugcPost-7504326966708326400-RpGV/" target="_blank" rel="noopener noreferrer" class="cta-link">
-                <span>Post LinkedIn (+140k)</span>
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <!-- 2. Plataforma BRETE -->
-        <article class="project-card" data-category="agrotech web mobile">
-          <div class="project-card-header">
-            <div class="project-brand-box">
-              <div class="project-app-icon" style="display:flex;align-items:center;justify-content:center;">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M12 2v20"/><path d="m17 5-5-3-5 3"/><path d="m17 19-5 3-5-3"/><path d="M2 12h20"/>
-                </svg>
-              </div>
-              <div class="project-titles">
-                <h3 class="project-app-name">Plataforma BRETE & Agro</h3>
-                <span class="project-tagline">Manejo Pecuário Comercial & Arquitetura Offline-First</span>
-              </div>
-            </div>
-            <span class="platform-pill">Fazenda Santa Tereza (MS)</span>
-          </div>
-
-          <p class="project-body-text">
-            Software de gestão e pesagem concebido na lida prática da Fazenda Santa Tereza para pecuária comercial de corte (recria e engorda). Projetado especificamente para o ambiente de curral, onde a conexão de internet é inexistente e o animal permanece contido no tronco por apenas 5 a 10 segundos.
-          </p>
-
-          <ul class="project-bullets">
-            <li><strong>Arquitetura Offline-First com IndexedDB:</strong> O front-end grava 100% dos dados localmente no navegador via <strong>Dexie.js</strong> em sub-milissegundos, calculando instantaneamente o Ganho Médio Diário (GMD) histórico e sincronizando com o Firebase ao retornar à sede. Cortou o tempo operacional do lote em 50% e extinguiu anotações em papel.</li>
-            <li><strong>Auditoria Zootécnica & ROI Comprovado:</strong> Relatórios de pesagem em PDF gerados pelo BRETE comprovaram déficit de ganho de peso em novilhas que testavam uma nova marca de sal mineral (Só Sal vs. Tortuga). O laudo técnico fundamentou a negociação do produtor, que conquistou a <strong>bonificação de 100 sacos gratuitos</strong> de suplemento.</li>
-            <li><strong>Evolução Multiplataforma:</strong> Migração de canivete suíço pecuário em Flutter (cotação diária da arroba via GitHub Actions serverless gratuita, calculadora de ágio de reposição e simulador de rentabilidade do lote).</li>
-          </ul>
-
-          <div class="project-footer">
-            <div class="tech-tags-cloud">
-              <span class="tag-badge">Offline-First</span>
-              <span class="tag-badge">Vue 3</span>
-              <span class="tag-badge">Dexie.js (IndexedDB)</span>
-              <span class="tag-badge">Flutter</span>
-              <span class="tag-badge">Firebase</span>
-              <span class="tag-badge">GitHub Actions</span>
-            </div>
-
-            <div class="project-cta-links">
-              <a href="#experiencia" class="cta-link">
-                <span>Ver experiência na fazenda ↓</span>
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <!-- 3. MomoCalc -->
-        <article class="project-card" data-category="mobile">
-          <div class="project-card-header">
-            <div class="project-brand-box">
-              <img src="./assets/momocalc-icon.png" alt="MomoCalc App Icon" class="project-app-icon">
-              <div class="project-titles">
-                <h3 class="project-app-name">MomoCalc</h3>
-                <span class="project-tagline">Calculadora Reversa de Tarifas Mobile Money (África)</span>
-              </div>
-            </div>
-            <span class="platform-pill">Google Play Store</span>
-          </div>
-
-          <p class="project-body-text">
-            Utilitário financeiro desenvolvido para atender milhões de pessoas que dependem de pagamentos móveis na África Subsaariana (Quênia, Tanzânia, Uganda e Ruanda), abrangendo redes como <strong>Safaricom M-Pesa, Vodacom, Airtel Money e MTN MoMo</strong>.
-          </p>
-
-          <ul class="project-bullets">
-            <li><strong>Cálculo Reverso Instantâneo:</strong> Determina o valor exato que o remetente deve transferir para que o beneficiário consiga sacar a quantia líquida desejada após desconto escalonado de taxas de agentes e retenções fiscais governamentais (Govt Levy).</li>
-            <li><strong>Teclado Numérico Nativo Customizado:</strong> Desenvolvido diretamente na view para eliminar o atraso de abertura e transição do teclado do sistema operacional, garantindo cálculo em tempo real sem latência.</li>
-            <li><strong>Localização e Clean Architecture:</strong> Implementado em Kotlin nativo com Clean Architecture, localização completa de strings para <strong>Swahili (Kiswahili)</strong> e Inglês, e funcionamento 100% offline.</li>
-          </ul>
-
-          <div class="project-footer">
-            <div class="tech-tags-cloud">
-              <span class="tag-badge">Android Nativo</span>
-              <span class="tag-badge">Kotlin</span>
-              <span class="tag-badge">Jetpack Compose</span>
-              <span class="tag-badge">Clean Architecture</span>
-              <span class="tag-badge">Localização Swahili</span>
-            </div>
-
-            <div class="project-cta-links">
-              <a href="https://play.google.com/store/apps/details?id=com.felipelaurindo.mobilemoneycalc" target="_blank" rel="noopener noreferrer" class="cta-link">
-                <span>Google Play Store</span>
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
-              </a>
-            </div>
-          </div>
-        </article>
-
-        <!-- 4. Elo Gestão Psi -->
-        <article class="project-card" data-category="web">
-          <div class="project-card-header">
-            <div class="project-brand-box">
-              <img src="./assets/elo-icon.png" alt="Elo Logo" class="project-app-icon">
-              <div class="project-titles">
-                <h3 class="project-app-name">Elo (Gestão Psi)</h3>
-                <span class="project-tagline">SaaS de Rotina Clínica para Psicólogos Autônomos</span>
-              </div>
-            </div>
-            <span class="platform-pill">SaaS em Produção</span>
-          </div>
-
-          <p class="project-body-text">
-            Software web em nuvem desenvolvido para eliminar o uso de planilhas desorganizadas na gestão de consultórios de psicologia autônomos. Construído e refinado diretamente na rotina clínica da psicóloga Jenyfer Maia.
-          </p>
-
-          <ul class="project-bullets">
-            <li><strong>Prontuários Éticos CFP:</strong> Estruturação de evoluções de pacientes com foco rigoroso nas diretrizes de sigilo, armazenamento e guarda documental do Conselho Federal de Psicologia.</li>
-            <li><strong>Agenda Integrada & Financeiro:</strong> Calendário de sessões com baixa automática, conciliação de recebimentos por convênio ou particular e visão consolidada de fluxo de caixa mensal.</li>
-          </ul>
-
-          <div class="project-footer">
-            <div class="tech-tags-cloud">
-              <span class="tag-badge">React</span>
-              <span class="tag-badge">Vue.js</span>
-              <span class="tag-badge">TypeScript</span>
-              <span class="tag-badge">SaaS</span>
-              <span class="tag-badge">Sigilo Ético CFP</span>
-            </div>
-
-            <div class="project-cta-links">
-              <a href="https://elogestaopsi.vercel.app" target="_blank" rel="noopener noreferrer" class="cta-link">
-                <span>Acessar Plataforma</span>
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
-              </a>
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         EXPERIÊNCIA PROFISSIONAL / CARREIRA
-         ==================================================================== -->
-    <section id="experiencia" class="section-area">
-      <div class="section-title-row">
-        <h2 class="section-heading">Experiência Profissional</h2>
-        <span class="section-counter">Carreira & Engenharia Corporativa</span>
-      </div>
-
-      <div class="career-timeline">
-
-        <!-- 1. Redesoft -->
-        <div class="career-item">
-          <div class="career-sidebar">
-            Agosto/2025 — Presente<br>
-            João Pessoa, PB
-          </div>
-          <div>
-            <div class="career-company-name">Redesoft</div>
-            <div class="career-role-title">Software Engineer & Systems Analyst / Backend Java & Front-End</div>
-            <p class="career-overview">
-              Atuação na análise de sistemas e desenvolvimento evolutivo do <strong>ERP B2Click</strong>, sistema corporativo de retaguarda voltado para redes de postos de combustíveis e lojas de conveniência (utilizado em mais de 200 postos no Brasil).
-            </p>
-            <ul class="career-deliveries">
-              <li><strong>Arquitetura do Módulo de Compras:</strong> Responsável técnico pelo fluxo completo de compras corporativas (solicitações, cotação com múltiplos fornecedores, conferência fiscal de NFe/XML com validação tributária de ICMS/PIS/COFINS, conferência física de recebimento e entrada automática de estoque). O módulo é utilizado de forma consistente pela alta diretoria das maiores redes clientes, que totalizam quase 200 filiais/postos. Condução periódica de apresentações técnicas e sessões de homologação com lideranças corporativas.</li>
-              <li><strong>Conciliação Financeira de Cartões:</strong> Desenvolvimento e manutenção de rotinas no backend em <strong>Java</strong> e consultas analíticas em <strong>SQL (Firebird/PostgreSQL)</strong> para processamento de layouts de grandes adquirentes (Cielo, Rede, Getnet), tratando conferência de vendas diárias das bombas contra créditos bancários, apuração de taxas contratuais (MDR) e estornos.</li>
-              <li><strong>Ponte Técnica entre POs e Engenharia (Unblocking):</strong> Atuação contínua com metodologias ágeis (Scrum/Kanban) na interface técnica com Product Owners, detalhando requisitos funcionais, escrevendo histórias de usuário com critérios de aceite (DoR/DoD), validando entregas e atuando na remoção ativa de impedimentos técnicos (unblocking) dos desenvolvedores.</li>
-              <li><strong>Qualidade, Observabilidade & RCA:</strong> Construção de testes unitários com JUnit, instrumentação de logs estruturados para monitoramento de rotinas em batch e diagnóstico de causa-raiz (RCA) de incidentes críticos em produção, atuando no mapeamento e mitigação de débitos técnicos.</li>
-              <li><strong>Engenharia Acelerada por IA:</strong> Incorporação diária de ferramentas de ponta (Claude Code, Google Antigravity, Cursor) no fluxo profissional para aceleração de código, refatoração de métodos legados, depuração de erros complexos e geração de testes.</li>
-            </ul>
-            <div class="tech-tags-cloud">
-              <span class="tag-badge">Java</span>
-              <span class="tag-badge">SQL (Firebird & PostgreSQL)</span>
-              <span class="tag-badge">Vue.js</span>
-              <span class="tag-badge">TypeScript</span>
-              <span class="tag-badge">APIs REST</span>
-              <span class="tag-badge">JUnit</span>
-              <span class="tag-badge">GitLab CI</span>
-              <span class="tag-badge">Systems Analysis</span>
-              <span class="tag-badge">ERP</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- 2. Fazenda Santa Tereza / BRETE -->
-        <div class="career-item">
-          <div class="career-sidebar">
-            Janeiro/2025 — Julho/2026<br>
-            Mato Grosso do Sul
-          </div>
-          <div>
-            <div class="career-company-name">Fazenda Santa Tereza</div>
-            <div class="career-role-title">Founding Product & Software Engineer · Plataforma BRETE</div>
-            <p class="career-overview">
-              Concepção completa de produto, design de telas e engenharia de software da plataforma BRETE para manejo de bovinocultura de corte comercial (recria e engorda).
-            </p>
-            <ul class="career-deliveries">
-              <li><strong>Engenharia Offline-First Radical:</strong> Construção de arquitetura local-first em Vue 3, Pinia e <strong>IndexedDB (Dexie.js)</strong> no navegador, permitindo a gravação de centenas de pesagens com latência sub-milissegundo em ambiente hostil de curral sem sinal de internet, com sincronização em lote ao retornar ao Wi-Fi da sede.</li>
-              <li><strong>Cálculo Automático de GMD:</strong> Implementação de regras de negócio zootécnicas para cálculo instantâneo do Ganho Médio Diário na balança do tronco, reduzindo em 50% o tempo operacional e eliminando anotações manuais em papel e redigitação de planilhas.</li>
-              <li><strong>Auditoria Zootécnica & Retorno Financeiro:</strong> Emissão de relatórios técnicos em PDF que comprovaram déficit de ganho de peso no teste de sal mineral de novilhas, servindo de base empírica para o produtor reaver <strong>100 sacos gratuitos de suplemento</strong> em acordo com o fabricante.</li>
-            </ul>
-            <div class="tech-tags-cloud">
-              <span class="tag-badge">Vue 3</span>
-              <span class="tag-badge">Dexie.js (IndexedDB)</span>
-              <span class="tag-badge">Offline-First</span>
-              <span class="tag-badge">Pinia</span>
-              <span class="tag-badge">Firebase</span>
-              <span class="tag-badge">PWA</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- 3. Embrapa Gado de Corte -->
-        <div class="career-item">
-          <div class="career-sidebar">
-            Outubro/2022 — Agosto/2025<br>
-            Campo Grande, MS
-          </div>
-          <div>
-            <div class="career-company-name">Embrapa — Unidade Gado de Corte</div>
-            <div class="career-role-title">Software Developer · PWA Pasto Certo</div>
-            <p class="career-overview">
-              Levantamento de requisitos, análise de sistemas e desenvolvimento no aplicativo institucional <strong>Pasto Certo</strong>, referência nacional da Embrapa para escolha técnica de cultivares forrageiras.
-            </p>
-            <ul class="career-deliveries">
-              <li><strong>Arquitetura de Micro-Frontend:</strong> Desenvolvimento modular desacoplado em Vue.js para o <strong>Calendário Digital de Manejo de Pastagens</strong>, concebido para interoperabilidade direta com órgãos estaduais de defesa agropecuária (como o <strong>IAGRO</strong>).</li>
-              <li><strong>Processamento Client-Side:</strong> Construção de rotinas no navegador para exportação de dados em planilhas Excel e relatórios analíticos em PDF sem sobrecarregar servidores de backend.</li>
-              <li><strong>Ambientes Conteinerizados:</strong> Operação prática de contêineres com <strong>Docker e Docker Compose</strong> para gerenciamento do ciclo de vida e homologação local de serviços integrados.</li>
-              <li><strong>Ergonomia em Campo:</strong> Padronização de componentes em Vuetify com foco em alto contraste para uso sob luz solar direta.</li>
-            </ul>
-            <div class="tech-tags-cloud">
-              <span class="tag-badge">Vue.js</span>
-              <span class="tag-badge">Vuetify</span>
-              <span class="tag-badge">Micro-Frontends</span>
-              <span class="tag-badge">Docker</span>
-              <span class="tag-badge">APIs REST</span>
-              <span class="tag-badge">Client-Side PDF/Excel</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- 4. Laurindo Automation & UFMS -->
-        <div class="career-item">
-          <div class="career-sidebar">
-            Março/2021 — Dezembro/2024<br>
-            Campo Grande, MS
-          </div>
-          <div>
-            <div class="career-company-name">Laurindo Automation & UFMS</div>
-            <div class="career-role-title">Engenharia de Hardware, Firmware & Baixo Nível · TCC</div>
-            <p class="career-overview">
-              Engenharia de hardware e firmware para sistemas embarcados, conectando barramentos físicos da indústria automotiva e telemetria a protocolos de software.
-            </p>
-            <ul class="career-deliveries">
-              <li><strong>TCC em Engenharia de Computação (UFMS):</strong> Projeto e confecção de placa de circuito impresso com datalogger para diagnóstico veicular via barramento CAN (ISO 11898-2) e OBD-II (SAE J1979) com orientação do Prof. Me. Fábio Iaione.</li>
-              <li><strong>Firmware em C/C++ & Barramento SPI:</strong> Integração de microcontroladores com controlador CAN MCP2515 e transceptor TJA1050 via SPI, gravando fluxo contínuo em cartão MicroSD.</li>
-              <li><strong>IoT & Automação:</strong> Desenvolvimento de scripts em Python e microcontroladores ESP32/Arduino para telemetria de sensores via protocolo MQTT e APIs REST.</li>
-            </ul>
-            <div class="tech-tags-cloud">
-              <span class="tag-badge">C / C++</span>
-              <span class="tag-badge">CAN Bus (ISO 11898-2)</span>
-              <span class="tag-badge">OBD-II (SAE J1979)</span>
-              <span class="tag-badge">Python</span>
-              <span class="tag-badge">ESP32 & Arduino</span>
-              <span class="tag-badge">SPI & MQTT</span>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         STACK & PRINCÍPIOS DE ENGENHARIA
-         ==================================================================== -->
-    <section class="section-area">
-      <div class="section-title-row">
-        <h2 class="section-heading">Stack Técnica & Heurísticas de Engenharia</h2>
-        <span class="section-counter">Tecnologias & Princípios Inegociáveis</span>
-      </div>
-
-      <div class="stack-grid-2col">
-        <div class="stack-box">
-          <div class="stack-group-heading">Mobile Nativo & Multiplataforma</div>
-          <div class="tech-tags-cloud">
-            <span class="tag-badge">Flutter (Dart)</span>
-            <span class="tag-badge">Kotlin (Android Nativo)</span>
-            <span class="tag-badge">Jetpack Compose</span>
-            <span class="tag-badge">Riverpod</span>
-            <span class="tag-badge">Clean Architecture</span>
-            <span class="tag-badge">SQLite / Hive</span>
-          </div>
-
-          <div class="stack-group-heading">Front-End Web & Sistemas Reativos</div>
-          <div class="tech-tags-cloud">
-            <span class="tag-badge">Vue.js (Vue 2 & 3)</span>
-            <span class="tag-badge">TypeScript</span>
-            <span class="tag-badge">JavaScript (ES6+)</span>
-            <span class="tag-badge">React (Hooks / Vite)</span>
-            <span class="tag-badge">Pinia</span>
-            <span class="tag-badge">Tailwind CSS</span>
-            <span class="tag-badge">Dexie.js (IndexedDB)</span>
-            <span class="tag-badge">Micro-Frontends</span>
-          </div>
-
-          <div class="stack-group-heading">Backend, Banco de Dados & Qualidade</div>
-          <div class="tech-tags-cloud">
-            <span class="tag-badge">Java</span>
-            <span class="tag-badge">SQL (PostgreSQL, Firebird, MySQL)</span>
-            <span class="tag-badge">APIs REST / RESTful</span>
-            <span class="tag-badge">JUnit</span>
-            <span class="tag-badge">JSON & XML (NFe)</span>
-            <span class="tag-badge">Firebase (Auth/Firestore)</span>
-          </div>
-
-          <div class="stack-group-heading">Baixo Nível, Cloud & DevOps</div>
-          <div class="tech-tags-cloud">
-            <span class="tag-badge">C / C++</span>
-            <span class="tag-badge">CAN Bus (ISO 11898-2)</span>
-            <span class="tag-badge">Docker & Docker Compose</span>
-            <span class="tag-badge">Git & GitLab CI</span>
-            <span class="tag-badge">GitHub Actions</span>
-            <span class="tag-badge">AWS (CloudWatch, S3)</span>
-          </div>
-        </div>
-
-        <div class="stack-box">
-          <div class="principles-list">
-            <div class="principle-item">
-              <strong>1. Offline-First por Princípio</strong>
-              <p>Conexão com a rede é um benefício transitório. As interfaces devem ser desenhadas para persistir dados primeiro no armazenamento local (IndexedDB/SQLite) com tempo de resposta sub-milissegundo e sincronizar de forma assíncrona ao restabelecer rede.</p>
-            </div>
-
-            <div class="principle-item">
-              <strong>2. Ergonomia Operacional & Baixa Latência</strong>
-              <p>Interfaces operadas em frentes de caixa, balcões ou sob a luz do sol exigem tipografia nítida, alto contraste, teclados otimizados e zero cliques supérfluos para quem opera sob pressão de fila.</p>
-            </div>
-
-            <div class="principle-item">
-              <strong>3. Da Física ao Software</strong>
-              <p>Compreender o funcionamento de registradores, microcontroladores e barramentos físicos orienta a construção de código web e mobile enxuto, prevenindo vazamentos de memória e gargalos de thread.</p>
-            </div>
-
-            <div class="principle-item">
-              <strong>4. Engenharia Aumentada por IA</strong>
-              <p>Uso contínuo de ferramentas avançadas de IA (Claude Code, Google Antigravity, Cursor) como esteira de produtividade diária para acelerar refatorações, isolar causa-raiz de bugs complexos e elevar cobertura de testes unitários.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         FORMAÇÃO ACADÊMICA & IDIOMAS
-         ==================================================================== -->
-    <section class="section-area">
-      <div class="section-title-row">
-        <h2 class="section-heading">Formação Acadêmica & Idiomas</h2>
-      </div>
-
-      <div class="education-languages-grid">
-        <div class="edu-card">
-          <div class="edu-entry">
-            <div class="edu-degree">Bacharelado em Engenharia de Computação</div>
-            <div class="edu-institution">Universidade Federal de Mato Grosso do Sul (UFMS) · 2018 – 2023</div>
-            <p class="edu-notes">Formação completa em arquitetura de computadores, sistemas operacionais, banco de dados e algoritmos. TCC em Datalogger veicular com barramento CAN (ISO 11898-2) e OBD-II (SAE J1979).</p>
-          </div>
-
-          <div class="edu-entry">
-            <div class="edu-degree">Engenharia Civil (Graduação Prévia — 4 anos)</div>
-            <div class="edu-institution">UFMS · 2014 – 2018</div>
-            <p class="edu-notes">Sólida formação em cálculo diferencial e integral, física aplicada, estruturas e raciocínio lógico-espacial antes da transição consciente para a computação.</p>
-          </div>
-
-          <div class="edu-entry">
-            <div class="edu-degree">Certificações Profissionais</div>
-            <p class="edu-notes" style="margin-top: 4px;">
-              • <strong>UX & Design Thinking: Experiência do Usuário nos Negócios</strong> — Udemy (2026 · ID: UC-269e9e11-e40d-4f11-9a7c-54a72d7f955d)<br>
-              • <strong>HCIA-AI V3.0 (Huawei Certified ICT Associate)</strong> — Huawei (2021)<br>
-              • <strong>Modelagem de Banco de Dados</strong> — Fundação Bradesco (2021)
-            </p>
-          </div>
-        </div>
-
-        <div class="edu-card">
-          <div class="lang-list">
-            <div class="lang-item">
-              <span class="lang-title">Inglês</span>
-              <span class="lang-proficiency">Avançado / Fluente</span>
-            </div>
-            <div class="lang-item">
-              <span class="lang-title">Português</span>
-              <span class="lang-proficiency">Nativo (Comunicação técnica e executiva)</span>
-            </div>
-            <div class="lang-item">
-              <span class="lang-title">Italiano</span>
-              <span class="lang-proficiency">Intermediário</span>
-            </div>
-            <div class="lang-item">
-              <span class="lang-title">Alemão</span>
-              <span class="lang-proficiency">Básico</span>
-            </div>
-            <div class="lang-item">
-              <span class="lang-title">Espanhol</span>
-              <span class="lang-proficiency">Básico</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         RODAPÉ OFICIAL & COMPLIANCE
-         ==================================================================== -->
-    <footer class="site-footer">
-      <div>
-        Felipe Matheus Laurindo de Oliveira · 2026
-      </div>
-
-      <div class="footer-links-group">
-        <a href="./privacidade.html">Central de Privacidade &amp; Termos de Serviço</a>
-        <a href="https://github.com/felipematheuslo" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a href="https://www.linkedin.com/in/felipe-laurindo" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <a href="mailto:felipe.m.laurindo@gmail.com">Contato</a>
-      </div>
-    </footer>
-
-  </div>
-
-  <div id="copyToastNotice" class="toast-notice">E-mail copiado para a área de transferência!</div>
+  <a href="#main-content" class="skip-link">
+    <span lang-en>Skip to main content</span>
+    <span lang-pt>Ir para o conteúdo principal</span>
+  </a>
 
   <!-- ====================================================================
-       SCRIPTS: FILTROS DE PROJETOS, TEMA E COPIAR E-MAIL
+       STICKY ARCHITECTURAL MULLION HEADER
        ==================================================================== -->
+  <header class="top-mullion-bar">
+    <div class="top-bar-inner">
+      <div class="top-bar-grid">
+        <a href="#top" class="brand-cluster" aria-label="Felipe Laurindo — Home">
+          <span class="brand-monogram" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square">
+              <path d="M4 5h10M4 12h7M4 5v14"/>
+              <path d="M14 5v14h6" stroke="var(--accent-sage)"/>
+            </svg>
+          </span>
+          <span class="brand-name">Felipe Laurindo</span>
+          <span class="brand-meta tabular">UTC-3 · REMOTE</span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="#products" class="nav-anchor">
+            <span lang-en>Products</span>
+            <span lang-pt>Produtos</span>
+          </a>
+          <a href="#systems" class="nav-anchor">
+            <span lang-en>Systems &amp; Career</span>
+            <span lang-pt>Sistemas &amp; Carreira</span>
+          </a>
+          <a href="#architecture" class="nav-anchor">
+            <span lang-en>Stack &amp; Credentials</span>
+            <span lang-pt>Stack &amp; Formação</span>
+          </a>
+          <a href="#open-source" class="nav-anchor">
+            <span lang-en>Open Source</span>
+            <span lang-pt>Código Aberto</span>
+          </a>
+        </nav>
+
+        <div class="UtilityControls">
+          <div class="lang-segmented" role="group" aria-label="Language switch">
+            <button type="button" class="lang-btn" data-lang-choice="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang-choice="pt" aria-pressed="false">PT</button>
+          </div>
+
+          <button type="button" id="themeToggleBtn" class="icon-control-btn" aria-label="Toggle color theme" title="Toggle theme">
+            <svg id="sunIcon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/>
+            </svg>
+            <svg id="moonIcon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="ledger-shell" id="top">
+    <main id="main-content" class="mullion-frame">
+
+      <!-- ====================================================================
+           FIRST VIEWPORT: 50/50 ARCHITECTURAL ELEVATION
+           ==================================================================== -->
+      <section class="hero-elevation" aria-labelledby="hero-heading">
+        <div class="hero-main-pane">
+          <div>
+            <h1 id="hero-heading" class="hero-title">
+              <span lang-en>From bare-metal <span class="tone-sage">CAN bus</span> to enterprise ERPs and <span class="tone-sage">live mobile products.</span></span>
+              <span lang-pt>Do <span class="tone-sage">barramento CAN</span> a ERPs corporativos e <span class="tone-sage">produtos móveis em produção.</span></span>
+            </h1>
+
+            <p class="hero-summary">
+              <span lang-en>I'm <strong>Felipe Matheus Laurindo de Oliveira</strong>, a Computer Engineer (UFMS) with <strong>4+ years in production</strong> across full-stack web systems, Java/SQL back-end architecture, and offline-first mobile engineering. I build software that survives zero-connectivity cattle corrals, high-volume fuel retail ERPs, and global low-RAM devices.</span>
+              <span lang-pt>Sou <strong>Felipe Matheus Laurindo de Oliveira</strong>, Engenheiro de Computação (UFMS) com <strong>4+ anos em produção</strong> entre sistemas web full-stack, arquitetura backend Java/SQL e engenharia mobile offline-first. Projeto software resiliente para currais sem sinal, ERPs de alta volumetria e dispositivos globais.</span>
+            </p>
+
+            <div class="hero-actions-row">
+              <a id="hero-primary-action" href="https://www.linkedin.com/in/felipe-laurindo" target="_blank" rel="noopener noreferrer" class="btn-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.64a1.66 1.66 0 1 0 0 3.32 1.66 1.66 0 0 0 0-3.32Z"/>
+                </svg>
+                <span lang-en>Connect on LinkedIn</span>
+                <span lang-pt>Conectar no LinkedIn</span>
+              </a>
+
+              <button type="button" id="btnCopyEmailHero" class="btn-secondary" data-copy-email>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="16" x="2" y="4" rx="2"/>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+                <span class="btn-copy-label">
+                  <span lang-en>Copy felipe.m.laurindo@gmail.com</span>
+                  <span lang-pt>Copiar felipe.m.laurindo@gmail.com</span>
+                </span>
+              </button>
+
+              <a href="https://github.com/felipematheuslo" target="_blank" rel="noopener noreferrer" class="inline-repo-link">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                </svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-coordinates-strip">
+            <div class="coord-cell">
+              <span class="coord-value">&gt;95% SQL cut</span>
+              <span class="coord-desc">
+                <span lang-en>~20 min to &lt;1 min across 150+ fuel stations</span>
+                <span lang-pt>~20 min para &lt;1 min em 150+ postos</span>
+              </span>
+            </div>
+            <div class="coord-cell">
+              <span class="coord-value">4+ yrs · 3+ remote</span>
+              <span class="coord-desc">
+                <span lang-en>Full US EST/CST &amp; EU afternoon overlap</span>
+                <span lang-pt>Overlap integral US EST/CST &amp; tarde EU</span>
+              </span>
+            </div>
+            <div class="coord-cell">
+              <span class="coord-value">5 shipped products</span>
+              <span class="coord-desc">
+                <span lang-en>Google Play, Web SaaS, AgTech &amp; B2B venues</span>
+                <span lang-pt>Google Play, SaaS Web, AgTech &amp; B2B</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-side-column" aria-label="Profile and dual-track summary">
+          <div class="portrait-pane">
+            <div class="portrait-frame">
+              <img src="./assets/felipe-matheus.jpg" alt="Felipe Matheus Laurindo de Oliveira" class="portrait-img" width="1792" height="2400">
+            </div>
+            <div class="portrait-bio-cell">
+              <div class="availability-indicator">
+                <span class="live-dot" aria-hidden="true"></span>
+                <span lang-en>Open to 100% Remote Roles</span>
+                <span lang-pt>Disponível · 100% Remoto</span>
+              </div>
+              <div>
+                <div class="portrait-identity-name">Felipe Matheus Laurindo</div>
+                <p class="portrait-degree">
+                  <span lang-en>B.Sc. Computer Engineering (UFMS) · João Pessoa, Brazil (UTC-3)</span>
+                  <span lang-pt>Engenharia de Computação (UFMS) · João Pessoa, PB (UTC-3)</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- 50/50 Dual-Track Interactive Switcher -->
+          <div class="dual-ledger-pane">
+            <div class="ledger-mode-tabs" role="tablist" aria-label="Portfolio perspective">
+              <button type="button" class="mode-switch-btn" role="tab" id="tab-products" aria-selected="true" aria-controls="panel-products" data-ledger-tab="products">
+                <span lang-en>Shipped Products (5)</span>
+                <span lang-pt>Produtos no Ar (5)</span>
+              </button>
+              <button type="button" class="mode-switch-btn" role="tab" id="tab-systems" aria-selected="false" aria-controls="panel-systems" data-ledger-tab="systems">
+                <span lang-en>Enterprise &amp; R&amp;D Proof</span>
+                <span lang-pt>Provas Corporativas &amp; P&amp;D</span>
+              </button>
+            </div>
+
+            <div id="panel-products" class="ledger-panel" role="tabpanel" aria-labelledby="tab-products">
+              <a href="#product-mamao" class="ledger-row-link">
+                <div>
+                  <span class="ledger-row-title">Mamão com Açúcar</span>
+                  <span class="ledger-row-sub">
+                    <span lang-en>Flutter Geospatial Mapping · Play Store &amp; Web</span>
+                    <span lang-pt>Mapeamento Geoespacial Flutter · Play Store &amp; Web</span>
+                  </span>
+                </div>
+                <span class="ledger-row-metric">299 active / 90d</span>
+              </a>
+              <a href="#product-brete" class="ledger-row-link">
+                <div>
+                  <span class="ledger-row-title">BRETE</span>
+                  <span class="ledger-row-sub">
+                    <span lang-en>Offline-First AgTech · Vue 3 + Flutter</span>
+                    <span lang-pt>AgTech Offline-First · Vue 3 + Flutter</span>
+                  </span>
+                </div>
+                <span class="ledger-row-metric amber">100-bag ROI</span>
+              </a>
+              <a href="#product-momocalc" class="ledger-row-link">
+                <div>
+                  <span class="ledger-row-title">MomoCalc</span>
+                  <span class="ledger-row-sub">
+                    <span lang-en>East Africa Mobile Money · Kotlin Compose</span>
+                    <span lang-pt>Tarifas Mobile Money · Kotlin Compose</span>
+                  </span>
+                </div>
+                <span class="ledger-row-metric">8m 34s avg</span>
+              </a>
+              <a href="#product-elo" class="ledger-row-link">
+                <div>
+                  <span class="ledger-row-title">Elo · Gestão Psi</span>
+                  <span class="ledger-row-sub">
+                    <span lang-en>Clinical SaaS · Next.js 16 + React 19</span>
+                    <span lang-pt>SaaS Clínico · Next.js 16 + React 19</span>
+                  </span>
+                </div>
+                <span class="ledger-row-metric cobalt">BI + Genogram</span>
+              </a>
+            </div>
+
+            <div id="panel-systems" class="ledger-panel" role="tabpanel" aria-labelledby="tab-systems" hidden>
+              <a href="#exp-redesoft" class="ledger-row-link">
+                <div>
+                  <span class="ledger-row-title">Redesoft · B2Click ERP</span>
+                  <span class="ledger-row-sub">
+                    <span lang-en>Java 21 · Firebird SQL · React · SEFAZ &amp; Cards</span>
+                    <span lang-pt>Java 21 · Firebird SQL · React · SEFAZ &amp; Cartões</span>
+                  </span>
+                </div>
+                <span class="ledger-row-metric">&gt;95% latency cut</span>
+              </a>
+              <a href="#exp-embrapa" class="ledger-row-link">
+                <div>
+                  <span class="ledger-row-title">Embrapa · Pasto Certo</span>
+                  <span class="ledger-row-sub">
+                    <span lang-en>Vue 3 Micro-Frontends · Node.js · Docker</span>
+                    <span lang-pt>Micro-Frontends Vue 3 · Node.js · Docker</span>
+                  </span>
+                </div>
+                <span class="ledger-row-metric cobalt">90k+ downloads</span>
+              </a>
+              <a href="#exp-ufms" class="ledger-row-link">
+                <div>
+                  <span class="ledger-row-title">UFMS · CAN Bus Datalogger</span>
+                  <span class="ledger-row-sub">
+                    <span lang-en>C/C++ · ISO 11898-2 · OBD-II · MCP2515 SPI</span>
+                    <span lang-pt>C/C++ · ISO 11898-2 · OBD-II · MCP2515 SPI</span>
+                  </span>
+                </div>
+                <span class="ledger-row-metric amber">500 kbps CAN</span>
+              </a>
+              <a href="#product-karaoke" class="ledger-row-link">
+                <div>
+                  <span class="ledger-row-title">Karaoke Queue Manager</span>
+                  <span class="ledger-row-sub">
+                    <span lang-en>Open-Source B2B WebSockets · Vue 3</span>
+                    <span lang-pt>WebSockets B2B Open-Source · Vue 3</span>
+                  </span>
+                </div>
+                <span class="ledger-row-metric cobalt">2 live venues</span>
+              </a>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- ====================================================================
+           SECTION 01 · INDEPENDENT PRODUCT STUDIO & LIVE APPLICATIONS
+           ==================================================================== -->
+      <section id="products" class="studio-showcase" aria-labelledby="products-heading">
+        <div class="section-band-header">
+          <div>
+            <h2 id="products-heading" class="section-heading">
+              <span lang-en>Independent Product Studio</span>
+              <span lang-pt>Estúdio de Produtos Próprios</span>
+            </h2>
+            <p class="section-subtitle">
+              <span lang-en>Production apps shipped to Google Play, Vercel, cattle ranches, and commercial venues. Commercial source repositories remain private; every live deployment is linked below.</span>
+              <span lang-pt>Aplicações em produção publicadas na Google Play, Vercel, fazendas de corte e estabelecimentos comerciais. Repositórios comerciais permanecem privados; os links públicos em produção estão abaixo.</span>
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter products by discipline">
+            <button type="button" class="filter-tab" data-filter="all" aria-pressed="true">
+              <span lang-en>All (5)</span>
+              <span lang-pt>Todos (5)</span>
+            </button>
+            <button type="button" class="filter-tab" data-filter="mobile" aria-pressed="false">Mobile</button>
+            <button type="button" class="filter-tab" data-filter="agrotech" aria-pressed="false">AgTech</button>
+            <button type="button" class="filter-tab" data-filter="web" aria-pressed="false">Web &amp; SaaS</button>
+            <button type="button" class="filter-tab" data-filter="oss" aria-pressed="false">Open Source</button>
+          </div>
+        </div>
+
+        <!-- BAY 1: MAMÃO COM AÇÚCAR -->
+        <article id="product-mamao" class="product-bay bay-split bay-sage" data-categories="mobile web">
+          <div class="bay-copy-pane">
+            <div>
+              <div class="product-identity-row">
+                <div class="product-title-group">
+                  <img src="./assets/mascot.png" alt="Mamão com Açúcar icon" class="product-icon" width="48" height="48">
+                  <div>
+                    <h3 class="product-name">Mamão com Açúcar</h3>
+                    <div class="product-domain-line">
+                      <span lang-en>Crowdsourced Urban Fruit Tree Mapping</span>
+                      <span lang-pt>Mapeamento Geoespacial Colaborativo de Fruteiras</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="status-chip-group">
+                  <span class="status-chip live">Play Store &amp; Web</span>
+                  <span class="status-chip">Source: Private</span>
+                </div>
+              </div>
+
+              <p class="product-narrative">
+                <span lang-en>Public fruit trees across Brazilian cities go unharvested because communities lack visibility into species and ripening windows. Built from the ground up in <strong>Flutter with the Impeller 60/120 FPS engine</strong>, unifying legacy Kotlin and React codebases into a single cross-platform object-centric map.</span>
+                <span lang-pt>Árvores frutíferas em áreas públicas se perdem por falta de visibilidade sobre espécies e janelas de maturação. Reconstruído em <strong>Flutter com motor Impeller a 60/120 FPS</strong>, unificando as bases antigas de Kotlin e React em um único mapa centrado na árvore.</span>
+              </p>
+
+              <div class="metrics-strip">
+                <div class="metric-box">
+                  <span class="metric-num">143k+</span>
+                  <span class="metric-caption">
+                    <span lang-en>Organic launch views</span>
+                    <span lang-pt>Visualizações no lançamento</span>
+                  </span>
+                </div>
+                <div class="metric-box">
+                  <span class="metric-num">299 / 90d</span>
+                  <span class="metric-caption">
+                    <span lang-en>Active users (4m 22s avg)</span>
+                    <span lang-pt>Usuários ativos (4m 22s média)</span>
+                  </span>
+                </div>
+                <div class="metric-box">
+                  <span class="metric-num">175 trees</span>
+                  <span class="metric-caption">
+                    <span lang-en>13 Brazilian states &amp; Canada</span>
+                    <span lang-pt>13 UFs brasileiras &amp; Canadá</span>
+                  </span>
+                </div>
+              </div>
+
+              <ul class="product-architecture-points">
+                <li>
+                  <span lang-en><strong>Geospatial Engine:</strong> <code>flutter_map 8</code> with OpenStreetMap + Esri Satellite layers, dynamic marker clustering, Haversine distance sorting, and a 71-species botanical guide by Brazilian biomes.</span>
+                  <span lang-pt><strong>Engine Geoespacial:</strong> <code>flutter_map 8</code> com OpenStreetMap + Satélite Esri, clustering dinâmico, ordenação geodésica (Haversine) e guia botânico com 71 espécies por bioma.</span>
+                </li>
+                <li>
+                  <span lang-en><strong>Progression &amp; LGPD Compliance:</strong> Infinite leveling system (<code>1 → ∞</code>), 2 km guest lockout, cascade account deletion, and GitHub Actions CI enforcing formatting, static analysis, and unit tests.</span>
+                  <span lang-pt><strong>Gamificação &amp; LGPD:</strong> Níveis infinitos (<code>1 → ∞</code>), modo visitante com raio de 2 km, exclusão de conta em cascata e CI no GitHub Actions validando análise estática e testes unitários.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="bay-footer">
+              <span class="stack-inline-list">Flutter · Dart · Riverpod · OpenStreetMap · Firebase · GitHub Actions</span>
+              <div class="action-links-row">
+                <a href="https://play.google.com/store/apps/details?id=com.felipelaurindo.mamaocomacucar" target="_blank" rel="noopener noreferrer" class="product-link-btn primary-tone">
+                  <span>Google Play</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+                <a href="https://mamaocomacucar.vercel.app/" target="_blank" rel="noopener noreferrer" class="product-link-btn">
+                  <span lang-en>Web App</span>
+                  <span lang-pt>Versão Web</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="bay-visual-pane">
+            <div class="phone-artifact-stage">
+              <div class="phone-bezel">
+                <img src="./assets/mamao-com-acucar-preview.jpg" alt="Mamão com Açúcar mobile map interface showing nearby fruit trees" width="1080" height="2305">
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- BAY 2: BRETE (WITH INTERACTIVE CORRAL INSTRUMENT) -->
+        <article id="product-brete" class="product-bay bay-split reverse bay-amber" data-categories="agrotech mobile web">
+          <div class="bay-visual-pane">
+            <div class="brete-instrument-frame" aria-label="Interactive BRETE offline corral weigh-in preview">
+              <div class="instrument-topbar">
+                <span class="offline-badge-live">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M2 12h4l3-9 5 18 3-9h5"/></svg>
+                  <span lang-en>CORRAL INSTRUMENT · 0 SIGNAL</span>
+                  <span lang-pt>MODO CURRAL · SEM SINAL</span>
+                </span>
+                <span class="tabular" style="color: var(--ink-muted);">IndexedDB / SQLite</span>
+              </div>
+
+              <div class="corral-selector-bar" role="group" aria-label="Select sample cattle ear tag">
+                <button type="button" class="corral-tag-btn" data-ear="0412" aria-pressed="true">#0412 · Lote A</button>
+                <button type="button" class="corral-tag-btn" data-ear="0847" aria-pressed="false">#0847 · Novilha</button>
+                <button type="button" class="corral-tag-btn" data-ear="1104" aria-pressed="false">#1104 · Boi</button>
+              </div>
+
+              <div class="corral-readout-grid">
+                <div class="readout-box">
+                  <span class="readout-label">
+                    <span lang-en>Current Weight</span>
+                    <span lang-pt>Peso Atual</span>
+                  </span>
+                  <span class="readout-val" id="breteWeightVal">418.5 kg</span>
+                </div>
+                <div class="readout-box">
+                  <span class="readout-label">
+                    <span lang-en>ADG (GMD)</span>
+                    <span lang-pt>GMD (g/dia)</span>
+                  </span>
+                  <span class="readout-val gain-good" id="breteGmdVal">+845 g/d</span>
+                </div>
+                <div class="readout-box">
+                  <span class="readout-label">
+                    <span lang-en>Previous Weigh-In</span>
+                    <span lang-pt>Pesagem Anterior</span>
+                  </span>
+                  <span class="readout-val" id="bretePrevVal">367.8 kg · 60d</span>
+                </div>
+                <div class="readout-box">
+                  <span class="readout-label">
+                    <span lang-en>Audit Status</span>
+                    <span lang-pt>Diagnóstico</span>
+                  </span>
+                  <span class="readout-val gain-good" id="breteStatusVal">Target Met</span>
+                </div>
+              </div>
+
+              <div class="corral-pipeline-svg">
+                <svg viewBox="0 0 380 54" width="100%" height="54" role="img" aria-label="Offline-first sync flow: Scale input to local storage to A4 PDF and cloud sync">
+                  <rect x="2" y="10" width="96" height="34" rx="4" fill="var(--bg-canvas)" stroke="var(--mullion-strong)"/>
+                  <text x="50" y="31" text-anchor="middle" fill="var(--ink-primary)" font-family="JetBrains Mono, monospace" font-size="10">0ms Local DB</text>
+                  <line x1="98" y1="27" x2="140" y2="27" stroke="var(--accent-amber)" stroke-width="1.5" stroke-dasharray="3 3"/>
+                  <rect x="140" y="10" width="100" height="34" rx="4" fill="var(--bg-canvas)" stroke="var(--accent-amber)"/>
+                  <text x="190" y="31" text-anchor="middle" fill="var(--accent-amber)" font-family="JetBrains Mono, monospace" font-size="10">ADG + A4 PDF</text>
+                  <line x1="240" y1="27" x2="282" y2="27" stroke="var(--mullion-strong)" stroke-width="1.5"/>
+                  <rect x="282" y="10" width="96" height="34" rx="4" fill="var(--bg-canvas)" stroke="var(--mullion-strong)"/>
+                  <text x="330" y="31" text-anchor="middle" fill="var(--ink-secondary)" font-family="JetBrains Mono, monospace" font-size="10">Async Sync</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <div class="bay-copy-pane">
+            <div>
+              <div class="product-identity-row">
+                <div class="product-title-group">
+                  <div class="product-icon-svg" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 2v20"/><path d="m17 5-5-3-5 3"/><path d="m17 19-5 3-5-3"/><path d="M2 12h20"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="product-name">BRETE</h3>
+                    <div class="product-domain-line">
+                      <span lang-en>Offline-First Livestock Management &amp; Auditing</span>
+                      <span lang-pt>Gestão Pecuária Offline-First &amp; Auditoria Zootécnica</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="status-chip-group">
+                  <span class="status-chip amber">INPI #943516862</span>
+                  <span class="status-chip">Source: Private</span>
+                </div>
+              </div>
+
+              <p class="product-narrative">
+                <span lang-en>Born in the cattle corrals of Estância Santa Tereza (MS), where there is zero cellular signal and an animal stays in the squeeze chute for only 5–10 seconds. Built for sunlight readability, 3-tap weigh-in capture, and direct financial return.</span>
+                <span lang-pt>Nascido no mangueiro da Estância Santa Tereza (MS), onde não existe sinal celular e o animal fica no tronco por apenas 5 a 10 segundos. Projetado para leitura sob sol forte, pesagem em até 3 toques e retorno financeiro direto.</span>
+              </p>
+
+              <div class="metrics-strip">
+                <div class="metric-box">
+                  <span class="metric-num">-50% time</span>
+                  <span class="metric-caption">
+                    <span lang-en>Faster corral data entry</span>
+                    <span lang-pt>Redução no tempo de curral</span>
+                  </span>
+                </div>
+                <div class="metric-box">
+                  <span class="metric-num">100 bags</span>
+                  <span class="metric-caption">
+                    <span lang-en>Free supplement audit bonus</span>
+                    <span lang-pt>Sacos ganhos em auditoria PDF</span>
+                  </span>
+                </div>
+                <div class="metric-box">
+                  <span class="metric-num">0 ms</span>
+                  <span class="metric-caption">
+                    <span lang-en>Local-first Dexie.js / SQLite</span>
+                    <span lang-pt>Gravação local sem internet</span>
+                  </span>
+                </div>
+              </div>
+
+              <ul class="product-architecture-points">
+                <li>
+                  <span lang-en><strong>Real Ranch Audit ROI:</strong> Automated A4 PDF weight-gain (ADG) reports proved mineral supplement underperformance in heifers, winning a <strong>100-bag supplier compensation</strong> for the ranch.</span>
+                  <span lang-pt><strong>ROI Comprovado no Campo:</strong> Relatórios A4 em PDF gerados pelo app comprovaram déficit de GMD no teste de sal mineral, garantindo <strong>100 sacos gratuitos</strong> de bonificação do fabricante.</span>
+                </li>
+                <li>
+                  <span lang-en><strong>Dual Platform Evolution:</strong> Local-first Vue 3 + Dexie.js PWA paired with the <code>brete-mobile</code> Flutter v3.0 app featuring herd financial ledgers, replacement calculators, and offline PDF export.</span>
+                  <span lang-pt><strong>Evolução Multiplataforma:</strong> PWA local-first (Vue 3 + Dexie.js) somada ao app Flutter <code>brete-mobile</code> v3.0 com financeiro global da fazenda, calculadoras de ágio/lucro e exportação PDF offline.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="bay-footer">
+              <span class="stack-inline-list">Flutter · Vue 3 · Dexie.js (IndexedDB) · Firebase · Offline A4 PDF</span>
+              <div class="action-links-row">
+                <a href="https://bretepecuaria.com/" target="_blank" rel="noopener noreferrer" class="product-link-btn primary-tone">
+                  <span>bretepecuaria.com</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- BAY 3 & 4: MOMOCALC + ELO (PAIRED STUDIO GRID) -->
+        <div class="bay-duo-grid">
+
+          <!-- MOMOCALC -->
+          <article id="product-momocalc" class="product-bay bay-duo-cell" data-categories="mobile">
+            <div>
+              <div class="product-identity-row">
+                <div class="product-title-group">
+                  <img src="./assets/momocalc-icon.png" alt="MomoCalc icon" class="product-icon" width="48" height="48">
+                  <div>
+                    <h3 class="product-name">MomoCalc</h3>
+                    <div class="product-domain-line">
+                      <span lang-en>East Africa Mobile Money Fee Utility</span>
+                      <span lang-pt>Calculadora Reversa Mobile Money (África)</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="status-chip-group">
+                  <span class="status-chip live">Play Store v1.4.0</span>
+                  <span class="status-chip">Source: Private</span>
+                </div>
+              </div>
+
+              <p class="product-narrative">
+                <span lang-en>100% offline native Android utility solving the reverse <em>"Send for Cash"</em> equation across Kenya, Uganda, and Tanzania—100% crash-free with <strong>8m 34s average engagement</strong> and bilingual <strong>English / Swahili</strong> UI.</span>
+                <span lang-pt>Utilitário Android nativo 100% offline que resolve o cálculo reverso de taxas para Quênia, Uganda e Tanzânia — <strong>100% livre de crashes</strong>, <strong>8m 34s de engajamento médio</strong> e interface bilíngue em <strong>Inglês e Swahili</strong>.</span>
+              </p>
+
+              <div class="momo-showcase-box" style="margin-top: 18px;">
+                <div class="momo-mini-phone">
+                  <img src="./assets/mobile-money-calc-preview.jpg" alt="MomoCalc Android UI preview" width="1080" height="2183">
+                </div>
+                <div class="momo-calc-live">
+                  <div class="momo-corridor-tabs" role="group" aria-label="Select East Africa mobile money corridor">
+                    <button type="button" class="momo-corridor-btn" data-corridor="ke" aria-pressed="true">KE · M-Pesa</button>
+                    <button type="button" class="momo-corridor-btn" data-corridor="ug" aria-pressed="false">UG · MTN/Airtel</button>
+                    <button type="button" class="momo-corridor-btn" data-corridor="tz" aria-pressed="false">TZ · Vodacom</button>
+                  </div>
+                  <div class="momo-receipt-lines">
+                    <div class="momo-line">
+                      <span>Target Cash</span>
+                      <span id="momoTargetVal">KES 5,000</span>
+                    </div>
+                    <div class="momo-line">
+                      <span id="momoFeeLabel">Transfer + Withdrawal</span>
+                      <span id="momoFeeVal">KES 166</span>
+                    </div>
+                    <div class="momo-line total">
+                      <span>Send Exact</span>
+                      <span id="momoTotalVal">KES 5,166</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bay-footer">
+              <span class="stack-inline-list">Kotlin · Jetpack Compose · Material 3 · MVVM · Swahili i18n · JUnit</span>
+              <div class="action-links-row">
+                <a href="https://play.google.com/store/apps/details?id=com.felipelaurindo.mobilemoneycalc" target="_blank" rel="noopener noreferrer" class="product-link-btn primary-tone">
+                  <span>Google Play</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- ELO GESTÃO PSI -->
+          <article id="product-elo" class="product-bay bay-duo-cell" data-categories="web">
+            <div>
+              <div class="product-identity-row">
+                <div class="product-title-group">
+                  <img src="./assets/elo-icon.png" alt="Elo Gestão Psi icon" class="product-icon" width="48" height="48">
+                  <div>
+                    <h3 class="product-name">Elo · Gestão Psi</h3>
+                    <div class="product-domain-line">
+                      <span lang-en>Clinical Practice, BI &amp; Financial SaaS</span>
+                      <span lang-pt>SaaS de Prontuário, BI &amp; Financeiro Clínico</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="status-chip-group">
+                  <span class="status-chip live">SaaS Live</span>
+                  <span class="status-chip">Source: Private</span>
+                </div>
+              </div>
+
+              <p class="product-narrative">
+                <span lang-en>Cloud workspace built for independent psychologists to unify CFP-compliant electronic health records, automated scheduling, financial reconciliation, BI dashboards, and interactive family genograms.</span>
+                <span lang-pt>Plataforma SaaS para psicólogos autônomos unificando prontuários éticos (CFP), agenda inteligente, fluxo financeiro, dashboards de BI e genograma familiar interativo.</span>
+              </p>
+
+              <div class="elo-workspace-frame" style="margin-top: 18px;">
+                <svg viewBox="0 0 380 128" width="100%" height="128" role="img" aria-label="Elo Clinical SaaS architecture diagram connecting React Flow genogram, Recharts BI, and PDF export">
+                  <rect x="6" y="10" width="112" height="44" rx="4" fill="var(--bg-canvas)" stroke="var(--accent-cobalt)"/>
+                  <text x="62" y="29" text-anchor="middle" fill="var(--ink-primary)" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600">@xyflow/react</text>
+                  <text x="62" y="44" text-anchor="middle" fill="var(--ink-muted)" font-family="Hanken Grotesk, sans-serif" font-size="9.5">Dagre Genogram</text>
+
+                  <rect x="134" y="10" width="112" height="44" rx="4" fill="var(--bg-canvas)" stroke="var(--mullion-strong)"/>
+                  <text x="190" y="29" text-anchor="middle" fill="var(--ink-primary)" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600">Recharts BI</text>
+                  <text x="190" y="44" text-anchor="middle" fill="var(--ink-muted)" font-family="Hanken Grotesk, sans-serif" font-size="9.5">Revenue &amp; Sessions</text>
+
+                  <rect x="262" y="10" width="112" height="44" rx="4" fill="var(--bg-canvas)" stroke="var(--mullion-strong)"/>
+                  <text x="318" y="29" text-anchor="middle" fill="var(--ink-primary)" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600">jsPDF / pdf-lib</text>
+                  <text x="318" y="44" text-anchor="middle" fill="var(--ink-muted)" font-family="Hanken Grotesk, sans-serif" font-size="9.5">Signed Clinical PDF</text>
+
+                  <path d="M62 54v18h256V54M190 54v32" fill="none" stroke="var(--accent-cobalt)" stroke-width="1.3"/>
+                  <rect x="86" y="86" width="208" height="34" rx="4" fill="var(--bg-pane)" stroke="var(--mullion-strong)"/>
+                  <text x="190" y="107" text-anchor="middle" fill="var(--accent-cobalt)" font-family="JetBrains Mono, monospace" font-size="10" font-weight="600">Next.js 16 · React 19 · Firebase</text>
+                </svg>
+              </div>
+            </div>
+
+            <div class="bay-footer">
+              <span class="stack-inline-list">Next.js 16 · React 19 · TypeScript · Tailwind v4 · Firebase · Vercel</span>
+              <div class="action-links-row">
+                <a href="https://elogestaopsi.vercel.app/" target="_blank" rel="noopener noreferrer" class="product-link-btn primary-tone">
+                  <span lang-en>Visit Platform</span>
+                  <span lang-pt>Acessar Plataforma</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- BAY 5: KARAOKE QUEUE MANAGER (OPEN SOURCE B2B) -->
+        <article id="product-karaoke" class="product-bay bay-split bay-cobalt" data-categories="web oss">
+          <div class="bay-copy-pane">
+            <div>
+              <div class="product-identity-row">
+                <div class="product-title-group">
+                  <div class="product-icon-svg" style="background: var(--bg-pane-cobalt); color: var(--accent-cobalt);" aria-hidden="true">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="m12 8-9.04 9.06a2.82 2.82 0 1 0 3.98 3.98L16 12"/><circle cx="17" cy="7" r="5"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <h3 class="product-name">Karaoke Queue Manager</h3>
+                    <div class="product-domain-line">
+                      <span lang-en>Real-Time B2B Venue Queue System</span>
+                      <span lang-pt>Fila em Tempo Real para Bares e Karaokês</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="status-chip-group">
+                  <span class="status-chip public">Public Repo</span>
+                  <span class="status-chip">2 Live Venues</span>
+                </div>
+              </div>
+
+              <p class="product-narrative">
+                <span lang-en>Commercial B2B web platform replacing paper slips with two synchronized real-time views: a no-login customer queue screen with live call highlight and an authenticated operator dashboard.</span>
+                <span lang-pt>Plataforma B2B em produção comercial substituindo fichas de papel por duas interfaces sincronizadas em tempo real: tela do cliente sem login com destaque ao ser chamado e painel autenticado do operador.</span>
+              </p>
+
+              <ul class="product-architecture-points">
+                <li>
+                  <span lang-en><strong>Production Venue Validation:</strong> Operated across <strong>2 commercial venues</strong>, processing ~50 song requests/night from 30–40 concurrent users with atomic Firebase Realtime Database counters.</span>
+                  <span lang-pt><strong>Validação Comercial Real:</strong> Operado em <strong>2 estabelecimentos</strong>, processando ~50 pedidos/noite de 30–40 clientes simultâneos com contadores atômicos no Firebase Realtime Database.</span>
+                </li>
+                <li>
+                  <span lang-en><strong>Low-Light MPA Architecture:</strong> Code-split customer and operator bundles in Vue 3 + Vuetify 3 designed for dark bar environments.</span>
+                  <span lang-pt><strong>Arquitetura MPA para Baixa Luz:</strong> Bundles separados para cliente e gerente em Vue 3 + Vuetify 3 calibrados para leitura em bares noturnos.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="bay-footer">
+              <span class="stack-inline-list">Vue 3 · Vuetify 3 · Firebase Realtime DB · WebSockets · MPA</span>
+              <div class="action-links-row">
+                <a href="https://github.com/felipematheuslo/karaoke-queue-manager" target="_blank" rel="noopener noreferrer" class="product-link-btn primary-tone">
+                  <span lang-en>View Source on GitHub</span>
+                  <span lang-pt>Ver Código no GitHub</span>
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="bay-visual-pane">
+            <div class="karaoke-preview-frame">
+              <img src="./assets/karaoke-queue-preview.png" alt="Karaoke Queue Manager client and operator interfaces" width="698" height="700">
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- ====================================================================
+           SECTION 02 · ENTERPRISE SYSTEMS, R&D & HARDWARE ROOTS
+           ==================================================================== -->
+      <section id="systems" class="systems-ledger" aria-labelledby="systems-heading">
+        <div class="section-band-header">
+          <div>
+            <h2 id="systems-heading" class="section-heading">
+              <span lang-en>Enterprise Engineering, R&amp;D &amp; Hardware Roots</span>
+              <span lang-pt>Engenharia Corporativa, P&amp;D &amp; Base em Hardware</span>
+            </h2>
+            <p class="section-subtitle">
+              <span lang-en>Measured production impact across multi-tenant ERPs, federal agricultural R&amp;D, and bare-metal automotive telemetry.</span>
+              <span lang-pt>Impacto mensurado em produção entre ERPs corporativos, pesquisa agropecuária na Embrapa e telemetria automotiva em baixo nível.</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- REDESOFT -->
+        <article id="exp-redesoft" class="career-act">
+          <div class="career-meta-pane">
+            <div>
+              <span class="career-period">AUG 2025 – NOV 2026</span>
+              <h3 class="career-org">Redesoft</h3>
+              <div class="career-role">
+                <span lang-en>Software Engineer · Full-Stack &amp; Systems Analyst</span>
+                <span lang-pt>Engenheiro de Software · Full-Stack &amp; Analista de Sistemas</span>
+              </div>
+            </div>
+            <div class="career-scale-note">
+              <span lang-en>B2Click ERP · ~15 corporate fuel retail chains (~200 stations across top accounts) · João Pessoa, PB</span>
+              <span lang-pt>ERP B2Click · ~15 redes de postos (~200 filiais nas maiores contas) · João Pessoa, PB</span>
+            </div>
+          </div>
+
+          <div class="career-proof-pane">
+            <div class="benchmark-bars">
+              <div class="bench-cell">
+                <span class="bench-delta">&gt;95% faster</span>
+                <span class="bench-detail">
+                  <span lang-en>Multi-company SQL invoice lookup (~20 min → &lt;1 min)</span>
+                  <span lang-pt>Consulta SQL multi-empresa (~20 min → &lt;1 min)</span>
+                </span>
+              </div>
+              <div class="bench-cell">
+                <span class="bench-delta">&gt;50% faster</span>
+                <span class="bench-detail">
+                  <span lang-en>Multi-tenant reporting via indexed per-company iteration</span>
+                  <span lang-pt>Relatórios pesados substituindo gargalos WHERE IN</span>
+                </span>
+              </div>
+              <div class="bench-cell">
+                <span class="bench-delta">~40% faster</span>
+                <span class="bench-detail">
+                  <span lang-en>Delivery acceleration via Claude Code &amp; SDD</span>
+                  <span lang-pt>Aceleração de entregas com Claude Code &amp; SDD</span>
+                </span>
+              </div>
+            </div>
+
+            <ul class="career-bullets">
+              <li>
+                <span lang-en><strong>Purchasing &amp; Supply Chain Owner:</strong> Technical lead for the end-to-end procurement workflow (requisitions, supplier quotes, NF-e/XML tax validation, SEFAZ background polling threads, physical receiving, and stock entry) used daily by executive leadership across ~200 stations.</span>
+                <span lang-pt><strong>Dono Técnico do Módulo de Compras:</strong> Responsável pelo fluxo completo de suprimentos (solicitações, cotações, validação fiscal NF-e/XML, threads em background na SEFAZ, conferência física e entrada de estoque) usado pela diretoria de ~200 postos.</span>
+              </li>
+              <li>
+                <span lang-en><strong>Financial Card &amp; Bank Reconciliation:</strong> Maintained high-volume Java 21 + Firebird SQL routines processing acquirer files (Cielo, Rede, Getnet, Stone, PagSeguro, 99Pay), NSU matching, MDR fees, and idempotent reprocessing guards.</span>
+                <span lang-pt><strong>Conciliação Bancária e de Cartões:</strong> Manutenção em Java 21 + Firebird SQL para layouts de adquirentes (Cielo, Rede, Getnet, Stone, PagSeguro, 99Pay), batimento de NSU, taxas MDR e guards idempotentes.</span>
+              </li>
+              <li>
+                <span lang-en><strong>ERP Web Migration &amp; PO Unblocking:</strong> Built a consolidated React product lookup interface with 12-month sales/purchase metrics, authored JUnit regression suites, and served as technical bridge between POs and engineering.</span>
+                <span lang-pt><strong>Migração Web React &amp; Ponte PO ↔ Engenharia:</strong> Criação da tela consolidada de produtos em React com métricas de 12 meses, testes unitários em JUnit e desbloqueio técnico junto a POs e clientes enterprise.</span>
+              </li>
+            </ul>
+
+            <span class="stack-inline-list">Java 21 · Firebird SQL · React · TypeScript · Apache Tomcat · JUnit · JasperReports · SEFAZ · GitLab</span>
+          </div>
+        </article>
+
+        <!-- EMBRAPA -->
+        <article id="exp-embrapa" class="career-act">
+          <div class="career-meta-pane">
+            <div>
+              <span class="career-period">OCT 2022 – AUG 2025</span>
+              <h3 class="career-org">Embrapa · Beef Cattle</h3>
+              <div class="career-role">
+                <span lang-en>Software Engineer · Frontend &amp; Full-Stack</span>
+                <span lang-pt>Engenheiro de Software · Frontend &amp; Full-Stack</span>
+              </div>
+            </div>
+            <div class="career-scale-note">
+              <span lang-en>100% Remote · Pasto Certo Ecosystem (90,000+ downloads) · Campo Grande, MS</span>
+              <span lang-pt>100% Remoto · Ecossistema Pasto Certo (90.000+ downloads) · Campo Grande, MS</span>
+            </div>
+          </div>
+
+          <div class="career-proof-pane">
+            <ul class="career-bullets">
+              <li>
+                <span lang-en><strong>Micro-Frontend Architecture (Module Federation):</strong> Engineered decoupled Vue 3 + Vuetify 3 + Pinia micro-frontends (<code>remote</code> producer portal + <code>manager</code> admin back-office) integrated with Node.js / Express / MongoDB REST APIs and JWT auth.</span>
+                <span lang-pt><strong>Micro-Frontends (Module Federation):</strong> Desenvolvimento dos módulos desacoplados em Vue 3 + Vuetify 3 + Pinia (portal do produtor e back-office administrativo) integrados a APIs REST em Node.js / Express / MongoDB com JWT.</span>
+              </li>
+              <li>
+                <span lang-en><strong>Client-Side Report Generation &amp; Offline Caching:</strong> Offloaded dynamic Excel (<code>.xlsx</code>) and PDF generation to the browser with Dexie.js (IndexedDB) caching, eliminating server bottlenecks across high-concurrency agricultural access.</span>
+                <span lang-pt><strong>Relatórios Client-Side &amp; Cache Offline:</strong> Geração dinâmica de Excel (<code>.xlsx</code>) e PDF diretamente no navegador com cache em Dexie.js (IndexedDB), evitando sobrecarga nos servidores públicos.</span>
+              </li>
+              <li>
+                <span lang-en><strong>Soil Fertilization Calculator &amp; Containers:</strong> Delivered visual nutrient gauges (ECharts) inside the Pasto Certo PWA alongside Docker Compose local orchestration, GitLab CI/CD, and Sentry monitoring.</span>
+                <span lang-pt><strong>Calculadora de Adubação &amp; Docker:</strong> Entrega de gauges visuais de nutrientes (ECharts) no PWA Pasto Certo, além de operação diária com Docker Compose, GitLab CI/CD e Sentry.</span>
+              </li>
+            </ul>
+
+            <span class="stack-inline-list">Vue 3 · Module Federation · Node.js · Express · MongoDB · Dexie.js · Docker Compose · GitLab CI · Sentry</span>
+          </div>
+        </article>
+
+        <!-- UFMS & HARDWARE -->
+        <article id="exp-ufms" class="career-act">
+          <div class="career-meta-pane">
+            <div>
+              <span class="career-period">2021 – 2024</span>
+              <h3 class="career-org">UFMS &amp; Laurindo Automation</h3>
+              <div class="career-role">
+                <span lang-en>Embedded Systems, CAN Bus &amp; IoT Firmware</span>
+                <span lang-pt>Sistemas Embarcados, Barramento CAN &amp; IoT</span>
+              </div>
+            </div>
+            <div class="career-scale-note">
+              <span lang-en>Computer Engineering Capstone &amp; Custom Hardware · Campo Grande, MS</span>
+              <span lang-pt>TCC em Engenharia de Computação &amp; Hardware Autoral · Campo Grande, MS</span>
+            </div>
+          </div>
+
+          <div class="career-proof-pane">
+            <ul class="career-bullets">
+              <li>
+                <span lang-en><strong>Automotive OBD-II / CAN Bus Datalogger (UFMS Capstone):</strong> Designed custom hardware and C/C++ firmware interfacing ATmega328P with MCP2515 CAN controller and TJA1050 transceiver over SPI to decode ISO 15765-4 (500 kbps) and SAE J1979 PIDs into continuous MicroSD logs.</span>
+                <span lang-pt><strong>Datalogger Veicular OBD-II / CAN Bus (TCC UFMS):</strong> Projeto de hardware e firmware em C/C++ integrando ATmega328P, controlador MCP2515 e transceptor TJA1050 via SPI para decodificar tráfego ISO 15765-4 (500 kbps) e PIDs SAE J1979 em cartão MicroSD.</span>
+              </li>
+              <li>
+                <span lang-en><strong>Home &amp; Commercial IoT:</strong> Built ESP32/ESP8266 sensor and relay firmware communicating via MQTT and Home Assistant over local networks.</span>
+                <span lang-pt><strong>Automação &amp; IoT:</strong> Desenvolvimento de firmware em ESP32/ESP8266 para telemetria e acionamento em rede local via protocolo MQTT e Home Assistant.</span>
+              </li>
+            </ul>
+
+            <span class="stack-inline-list">C / C++ · CAN Bus (ISO 11898-2) · OBD-II (SAE J1979) · SPI · ESP32 · MQTT · Python</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- ====================================================================
+           SECTION 03 · TECHNICAL MATRIX, PRINCIPLES & CREDENTIALS
+           ==================================================================== -->
+      <section id="architecture" class="architecture-split" aria-labelledby="arch-heading">
+        <div class="matrix-pane">
+          <h2 id="arch-heading" class="pane-subheading">
+            <span lang-en>Technical Stack Matrix</span>
+            <span lang-pt>Matriz Técnica</span>
+          </h2>
+
+          <div class="stack-table">
+            <div class="stack-row">
+              <div class="stack-domain">
+                <span lang-en>Backend &amp; APIs</span>
+                <span lang-pt>Backend &amp; APIs</span>
+              </div>
+              <div class="stack-items">Java 21, Spring Boot, Node.js, Express, Python, REST APIs, JWT, JUnit, Apache Tomcat, JasperReports</div>
+            </div>
+            <div class="stack-row">
+              <div class="stack-domain">
+                <span lang-en>Frontend &amp; UX</span>
+                <span lang-pt>Frontend &amp; UX</span>
+              </div>
+              <div class="stack-items">React 19, Next.js 16, Vue 2 &amp; 3, TypeScript, Tailwind CSS, Vuetify, Pinia, Module Federation, PWA</div>
+            </div>
+            <div class="stack-row">
+              <div class="stack-domain">Mobile</div>
+              <div class="stack-items">Flutter, Dart, Riverpod, Kotlin, Jetpack Compose (Material 3), Clean Architecture, MVVM, Coroutines</div>
+            </div>
+            <div class="stack-row">
+              <div class="stack-domain">
+                <span lang-en>Data &amp; Cloud</span>
+                <span lang-pt>Dados &amp; Nuvem</span>
+              </div>
+              <div class="stack-items">PostgreSQL, Firebird SQL, MongoDB, Firebase (Firestore, Realtime DB, Auth), IndexedDB (Dexie.js), AWS, Docker</div>
+            </div>
+            <div class="stack-row">
+              <div class="stack-domain">
+                <span lang-en>Workflow &amp; AI</span>
+                <span lang-pt>Workflow &amp; IA</span>
+              </div>
+              <div class="stack-items">Git, GitHub Actions, GitLab CI, Vercel, Sentry, Claude Code, Spec-Driven Development (SDD), MCP</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="principles-pane">
+          <div>
+            <h2 class="pane-subheading">
+              <span lang-en>Engineering Heuristics</span>
+              <span lang-pt>Heurísticas de Engenharia</span>
+            </h2>
+
+            <div class="heuristics-grid">
+              <div class="heuristic-row">
+                <strong>
+                  <span lang-en>1. Offline-First by Default</span>
+                  <span lang-pt>1. Offline-First por Princípio</span>
+                </strong>
+                <p>
+                  <span lang-en>Persist locally first (IndexedDB / SQLite) at sub-millisecond latency and sync asynchronously when connectivity returns.</span>
+                  <span lang-pt>Persistir primeiro localmente (IndexedDB / SQLite) em sub-milissegundos e sincronizar de forma assíncrona quando houver rede.</span>
+                </p>
+              </div>
+              <div class="heuristic-row">
+                <strong>
+                  <span lang-en>2. Ergonomics Under Field &amp; Queue Pressure</span>
+                  <span lang-pt>2. Ergonomia sob Pressão Real</span>
+                </strong>
+                <p>
+                  <span lang-en>Interfaces built for cash registers, bars, and sunlit cattle corrals demand high contrast, 44px+ targets, and zero superfluous clicks.</span>
+                  <span lang-pt>Interfaces para frente de caixa, bares e currais sob sol forte exigem alto contraste, alvos táteis generosos e zero cliques supérfluos.</span>
+                </p>
+              </div>
+              <div class="heuristic-row">
+                <strong>
+                  <span lang-en>3. Root-Cause First Principles</span>
+                  <span lang-pt>3. Causa Raiz &amp; Primeiros Princípios</span>
+                </strong>
+                <p>
+                  <span lang-en>From physical bus noise on CAN networks to SQL index bottlenecks across 200 branches, fix the mechanism—not the symptom.</span>
+                  <span lang-pt>Do ruído físico em barramento CAN a gargalos de índice SQL em 200 filiais, resolver o mecanismo interno — nunca o sintoma.</span>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="credentials-box">
+            <div class="cred-line">
+              <span class="cred-title">
+                <span lang-en>B.Sc. Computer Engineering · UFMS</span>
+                <span lang-pt>Bacharelado em Engenharia de Computação · UFMS</span>
+              </span>
+              <span class="cred-meta">2018 – 2023</span>
+            </div>
+            <div class="cred-line">
+              <span class="cred-title">UX &amp; Design Thinking: User Experience in Business</span>
+              <span class="cred-meta">Udemy · 2026</span>
+            </div>
+            <div class="cred-line">
+              <span class="cred-title">Huawei Certified ICT Associate · AI (HCIA-AI V3.0)</span>
+              <span class="cred-meta">Huawei · 2021</span>
+            </div>
+            <div class="cred-line">
+              <span class="cred-title">
+                <span lang-en>Languages</span>
+                <span lang-pt>Idiomas</span>
+              </span>
+              <span class="cred-meta">
+                <span lang-en>EN Fluent · PT Native · IT Int. · DE/ES Basic</span>
+                <span lang-pt>EN Fluente · PT Nativo · IT Interm. · DE/ES Básico</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION 04 · PUBLIC OPEN-SOURCE REPOSITORIES
+           ==================================================================== -->
+      <section id="open-source" aria-labelledby="oss-heading">
+        <div class="section-band-header">
+          <div>
+            <h2 id="oss-heading" class="section-heading">
+              <span lang-en>Public GitHub Repositories</span>
+              <span lang-pt>Repositórios Públicos no GitHub</span>
+            </h2>
+            <p class="section-subtitle">
+              <span lang-en>Open-source tools and public infrastructure actively maintained on GitHub.</span>
+              <span lang-pt>Ferramentas de código aberto e infraestrutura pública mantidas no GitHub.</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="oss-grid">
+          <a href="https://github.com/felipematheuslo/karaoke-queue-manager" target="_blank" rel="noopener noreferrer" class="oss-cell">
+            <div>
+              <span class="oss-repo-name">
+                karaoke-queue-manager
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </span>
+              <p class="oss-desc">
+                <span lang-en>Real-time karaoke queue manager deployed in live commercial venues with zero-login customer flow and KJ dashboard.</span>
+                <span lang-pt>Gerenciador de fila em tempo real usado em estabelecimentos comerciais com fluxo sem login para clientes e painel do operador.</span>
+              </p>
+            </div>
+            <span class="oss-stack">Vue 3 · Vuetify 3 · Firebase Realtime DB</span>
+          </a>
+
+          <a href="https://github.com/felipematheuslo/pc-vitals-widget" target="_blank" rel="noopener noreferrer" class="oss-cell">
+            <div>
+              <span class="oss-repo-name">
+                pc-vitals-widget
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </span>
+              <p class="oss-desc">
+                <span lang-en>Lightweight (&lt; 1 MB) standalone Windows HUD widget displaying real-time CPU, GPU, VRAM, and RAM telemetry.</span>
+                <span lang-pt>Widget HUD portátil (&lt; 1 MB) para Windows exibindo telemetria de CPU, GPU, VRAM e RAM em tempo real.</span>
+              </p>
+            </div>
+            <span class="oss-stack">C# · .NET · LibreHardwareMonitorLib</span>
+          </a>
+
+          <a href="https://github.com/felipematheuslo/felipematheuslo.github.io" target="_blank" rel="noopener noreferrer" class="oss-cell">
+            <div>
+              <span class="oss-repo-name">
+                felipematheuslo.github.io
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg>
+              </span>
+              <p class="oss-desc">
+                <span lang-en>This bilingual engineering portfolio alongside Google Play Trader &amp; LGPD legal compliance pages.</span>
+                <span lang-pt>Este portfólio bilíngue junto às páginas oficiais de conformidade LGPD e Google Play Trader.</span>
+              </p>
+            </div>
+            <span class="oss-stack">HTML · CSS · Vanilla JS · GitHub Pages</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           CLOSING CONVERSION BAND & LEGAL FOOTER
+           ==================================================================== -->
+      <section class="closing-band" aria-labelledby="closing-heading">
+        <div>
+          <h2 id="closing-heading" class="closing-heading">
+            <span lang-en>Ready to ship resilient software with your remote engineering team.</span>
+            <span lang-pt>Pronto para construir software resiliente com seu time remoto.</span>
+          </h2>
+          <p class="closing-sub">
+            <span lang-en>Available immediately for 100% remote Full-Stack, Frontend, or Mobile roles (UTC-3 · US/EU/Brazil).</span>
+            <span lang-pt>Disponibilidade imediata para posições 100% remotas Full-Stack, Frontend ou Mobile (UTC-3 · EUA/Europa/Brasil).</span>
+          </p>
+        </div>
+
+        <div class="action-links-row">
+          <a href="https://www.linkedin.com/in/felipe-laurindo" target="_blank" rel="noopener noreferrer" class="btn-primary">
+            <span lang-en>Message on LinkedIn</span>
+            <span lang-pt>Conversar no LinkedIn</span>
+          </a>
+          <button type="button" class="btn-secondary" data-copy-email>
+            <span class="btn-copy-label">
+              <span lang-en>Copy Email</span>
+              <span lang-pt>Copiar E-mail</span>
+            </span>
+          </button>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <div>Felipe Matheus Laurindo de Oliveira · 2026</div>
+        <nav class="footer-links" aria-label="Footer and legal links">
+          <a href="./privacidade.html">
+            <span lang-en>Privacy &amp; Terms Hub (LGPD)</span>
+            <span lang-pt>Central de Privacidade &amp; Termos (LGPD)</span>
+          </a>
+          <a href="https://github.com/felipematheuslo" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/felipe-laurindo" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="mailto:felipe.m.laurindo@gmail.com">felipe.m.laurindo@gmail.com</a>
+        </nav>
+      </footer>
+
+    </main>
+  </div>
+
+  <div id="copyToastNotice" class="toast-banner" role="status" aria-live="polite">
+    <span lang-en>Email copied: felipe.m.laurindo@gmail.com</span>
+    <span lang-pt>E-mail copiado: felipe.m.laurindo@gmail.com</span>
+  </div>
+
   <script>
-    // 1. Filtro Dinâmico de Projetos
-    const filterButtons = document.querySelectorAll('.filter-btn');
-    const projectCards = document.querySelectorAll('.project-card');
+    (function () {
+      const root = document.documentElement;
+      const mainEl = document.getElementById('main-content');
 
-    filterButtons.forEach(btn => {
-      btn.addEventListener('click', () => {
-        filterButtons.forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
+      // 1. Bilingual EN / PT switcher (zero-reload, blur-masked)
+      const langButtons = document.querySelectorAll('[data-lang-choice]');
+      function applyLanguage(nextLang, animate) {
+        if (animate && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          mainEl.classList.add('lang-switching');
+          setTimeout(() => {
+            root.setAttribute('data-lang', nextLang);
+            root.setAttribute('lang', nextLang === 'pt' ? 'pt-BR' : 'en');
+            mainEl.classList.remove('lang-switching');
+          }, 90);
+        } else {
+          root.setAttribute('data-lang', nextLang);
+          root.setAttribute('lang', nextLang === 'pt' ? 'pt-BR' : 'en');
+        }
+        langButtons.forEach(btn => {
+          btn.setAttribute('aria-pressed', String(btn.getAttribute('data-lang-choice') === nextLang));
+        });
+        localStorage.setItem('portfolio_lang', nextLang);
+      }
 
-        const filter = btn.getAttribute('data-filter');
+      const activeLang = root.getAttribute('data-lang') || 'en';
+      applyLanguage(activeLang, false);
 
-        projectCards.forEach(card => {
-          if (filter === 'all') {
-            card.style.display = 'block';
-          } else {
-            const categories = card.getAttribute('data-category').split(' ');
-            if (categories.includes(filter)) {
-              card.style.display = 'block';
-            } else {
-              card.style.display = 'none';
-            }
+      langButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const choice = btn.getAttribute('data-lang-choice');
+          if (choice !== root.getAttribute('data-lang')) {
+            applyLanguage(choice, true);
           }
         });
       });
-    });
 
-    // 2. Alternador de Tema Escuro / Claro com Persistência
-    const themeBtn = document.getElementById('themeToggleBtn');
-    const sunSvg = document.getElementById('sunIcon');
-    const moonSvg = document.getElementById('moonIcon');
+      // 2. Theme Toggle (Dark Petrol Slate <-> Warm Mineral Limestone)
+      const themeBtn = document.getElementById('themeToggleBtn');
+      const sunSvg = document.getElementById('sunIcon');
+      const moonSvg = document.getElementById('moonIcon');
 
-    function setTheme(isLight) {
-      if (isLight) {
-        document.body.classList.add('light-theme');
-        sunSvg.style.display = 'block';
-        moonSvg.style.display = 'none';
-      } else {
-        document.body.classList.remove('light-theme');
-        sunSvg.style.display = 'none';
-        moonSvg.style.display = 'block';
+      function applyTheme(isLight) {
+        document.body.classList.toggle('light-theme', isLight);
+        sunSvg.style.display = isLight ? 'block' : 'none';
+        moonSvg.style.display = isLight ? 'none' : 'block';
       }
-    }
 
-    const currentSavedTheme = localStorage.getItem('theme');
-    if (currentSavedTheme === 'light') {
-      setTheme(true);
-    } else {
-      setTheme(false);
-    }
+      applyTheme(localStorage.getItem('theme') === 'light');
 
-    themeBtn.addEventListener('click', () => {
-      const isLightNow = document.body.classList.contains('light-theme');
-      const nextThemeIsLight = !isLightNow;
-      setTheme(nextThemeIsLight);
-      localStorage.setItem('theme', nextThemeIsLight ? 'light' : 'dark');
-    });
-
-    // 3. Copiar E-mail com Toast
-    function copyEmailAddress() {
-      const email = 'felipe.m.laurindo@gmail.com';
-      navigator.clipboard.writeText(email).then(() => {
-        const toast = document.getElementById('copyToastNotice');
-        toast.classList.add('visible');
-        setTimeout(() => toast.classList.remove('visible'), 2500);
+      themeBtn.addEventListener('click', () => {
+        const nextIsLight = !document.body.classList.contains('light-theme');
+        applyTheme(nextIsLight);
+        localStorage.setItem('theme', nextIsLight ? 'light' : 'dark');
       });
-    }
-  </script>
 
+      // 3. Hero 50/50 Dual-Track Tabs (Products vs Systems)
+      const ledgerTabs = document.querySelectorAll('[data-ledger-tab]');
+      const ledgerPanels = {
+        products: document.getElementById('panel-products'),
+        systems: document.getElementById('panel-systems')
+      };
+
+      ledgerTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          const target = tab.getAttribute('data-ledger-tab');
+          ledgerTabs.forEach(t => t.setAttribute('aria-selected', String(t === tab)));
+          Object.keys(ledgerPanels).forEach(key => {
+            ledgerPanels[key].hidden = key !== target;
+          });
+        });
+      });
+
+      // 4. Studio Product Category Filter
+      const filterTabs = document.querySelectorAll('.filter-tab');
+      const productBays = document.querySelectorAll('.product-bay[data-categories]');
+
+      filterTabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          const filter = tab.getAttribute('data-filter');
+          filterTabs.forEach(t => t.setAttribute('aria-pressed', String(t === tab)));
+          productBays.forEach(bay => {
+            if (filter === 'all') {
+              bay.hidden = false;
+            } else {
+              const cats = bay.getAttribute('data-categories').split(' ');
+              bay.hidden = !cats.includes(filter);
+            }
+          });
+        });
+      });
+
+      // 5. Interactive BRETE Corral Instrument
+      const cattleSamples = {
+        '0412': { weight: '418.5 kg', gmd: '+845 g/d', prev: '367.8 kg · 60d', status: 'Target Met', good: true },
+        '0847': { weight: '312.0 kg', gmd: '+321 g/d', prev: '292.7 kg · 60d', status: 'Supplement Alert', good: false },
+        '1104': { weight: '504.2 kg', gmd: '+1,120 g/d', prev: '437.0 kg · 60d', status: 'Slaughter Ready', good: true }
+      };
+      const earButtons = document.querySelectorAll('.corral-tag-btn');
+      const wEl = document.getElementById('breteWeightVal');
+      const gEl = document.getElementById('breteGmdVal');
+      const pEl = document.getElementById('bretePrevVal');
+      const sEl = document.getElementById('breteStatusVal');
+
+      earButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const sample = cattleSamples[btn.getAttribute('data-ear')];
+          if (!sample) return;
+          earButtons.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+          wEl.textContent = sample.weight;
+          gEl.textContent = sample.gmd;
+          pEl.textContent = sample.prev;
+          sEl.textContent = sample.status;
+          gEl.classList.toggle('gain-good', sample.good);
+          gEl.classList.toggle('gain-alert', !sample.good);
+          sEl.classList.toggle('gain-good', sample.good);
+          sEl.classList.toggle('gain-alert', !sample.good);
+        });
+      });
+
+      // 6. Interactive MomoCalc Corridor Preview
+      const corridors = {
+        ke: { target: 'KES 5,000', label: 'M-Pesa Send + Withdraw', fee: 'KES 166', total: 'KES 5,166' },
+        ug: { target: 'UGX 100,000', label: 'Fee + 0.5% Govt Tax', fee: 'UGX 2,950', total: 'UGX 102,950' },
+        tz: { target: 'TZS 50,000', label: 'Vodacom + Govt Levy', fee: 'TZS 2,410', total: 'TZS 52,410' }
+      };
+      const corridorBtns = document.querySelectorAll('.momo-corridor-btn');
+      const mTarget = document.getElementById('momoTargetVal');
+      const mLabel = document.getElementById('momoFeeLabel');
+      const mFee = document.getElementById('momoFeeVal');
+      const mTotal = document.getElementById('momoTotalVal');
+
+      corridorBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const data = corridors[btn.getAttribute('data-corridor')];
+          if (!data) return;
+          corridorBtns.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+          mTarget.textContent = data.target;
+          mLabel.textContent = data.label;
+          mFee.textContent = data.fee;
+          mTotal.textContent = data.total;
+        });
+      });
+
+      // 7. 1-Click Email Copy with Sonner-like Toast
+      const toast = document.getElementById('copyToastNotice');
+      let toastTimer;
+      document.querySelectorAll('[data-copy-email]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const email = 'felipe.m.laurindo@gmail.com';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(email);
+          }
+          toast.classList.add('visible');
+          clearTimeout(toastTimer);
+          toastTimer = setTimeout(() => toast.classList.remove('visible'), 2600);
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
