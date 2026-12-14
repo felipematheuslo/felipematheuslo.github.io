@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Política de Privacidade — BRETE</title>
+  <meta name="description" content="Política de Privacidade, proteção de dados pessoais (LGPD) e instruções de exclusão de conta do aplicativo BRETE.">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="icon" type="image/png" href="../assets/brete-icon.png">
+</head>
+<body>
+
+  <!-- Barra de Navegação -->
+  <header class="site-header">
+    <div class="header-container">
+      <a href="../privacidade.html" class="brand-link">
+        <img src="../assets/brete-icon.png" alt="BRETE" class="brand-img">
+        <span>BRETE</span>
+      </a>
+      <nav class="header-nav">
+        <a href="../privacidade.html" class="nav-link">← Central de Privacidade</a>
+        <a href="./index.html" class="nav-link active">Privacidade</a>
+        <a href="./termos.html" class="nav-link">Termos de Uso</a>
+        <a href="#exclusao" class="nav-link">Excluir Conta</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Conteúdo Principal -->
+  <main class="main-content">
+
+    <article class="policy-card">
+
+      <!-- Cabeçalho do Documento -->
+      <div style="margin-bottom: 24px;">
+        <div class="hero-tag" style="margin-bottom: 12px;">Proteção de Dados &amp; LGPD</div>
+        <h1 style="font-size: 1.85rem; font-weight: 800; color: var(--stone-950); letter-spacing: -0.02em; margin-bottom: 8px;">
+          Política de Privacidade — BRETE
+        </h1>
+        <p style="font-size: 0.88rem; color: var(--stone-500); font-weight: 500;">
+          Última atualização: 14 de dezembro de 2026 • Pacote: <code>com.felipelaurindo.brete</code> (Android &amp; iOS)
+        </p>
+      </div>
+
+      <div class="hero-badges" style="margin-bottom: 24px;">
+        <span class="badge badge-green">✓ LGPD (Lei nº 13.709/2018)</span>
+        <span class="badge badge-green">✓ Offline-First + Backup Isolado</span>
+        <span class="badge badge-green">✓ Exclusão Total no App</span>
+        <span class="badge badge-orange">Google Play Data Safety</span>
+        <span class="badge badge-orange">Apple App Privacy</span>
+      </div>
+
+      <p>
+        Esta Política de Privacidade descreve como o aplicativo <strong>BRETE — Gestão Pecuária de Corte e Bolso</strong> ("Aplicativo"), desenvolvido e mantido por <strong>Felipe Matheus Laurindo de Oliveira</strong> ("Controlador"), coleta, armazena, utiliza e protege os seus dados pessoais e operacionais em conformidade com a <strong>Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018)</strong>.
+      </p>
+
+      <!-- Sumário -->
+      <nav class="toc-box" aria-label="Sumário da Política de Privacidade">
+        <div class="toc-title">
+          <span>📑</span> Sumário
+        </div>
+        <ul class="toc-list">
+          <li><a href="#dados-coletados" class="toc-link">1. Quais Dados Coletamos</a></li>
+          <li><a href="#armazenamento" class="toc-link">2. Armazenamento Local e Backup em Nuvem</a></li>
+          <li><a href="#compartilhamento" class="toc-link">3. Compartilhamento e Terceiros</a></li>
+          <li><a href="#exclusao" class="toc-link" style="color: var(--color-rose); font-weight: 700;">4. Retenção e Exclusão Total de Conta e Dados</a></li>
+          <li><a href="#direitos" class="toc-link">5. Seus Direitos como Titular (Art. 18 da LGPD)</a></li>
+          <li><a href="#contato" class="toc-link">6. Controlador e Canal de Contato (DPO)</a></li>
+        </ul>
+      </nav>
+
+      <section id="dados-coletados">
+        <h2>1. Quais Dados Coletamos</h2>
+        <p>Adotamos o princípio da minimização de dados, coletando apenas o estritamente necessário para o funcionamento do aplicativo e do backup em nuvem:</p>
+        <ul>
+          <li><strong>Dados de conta:</strong> nome ou apelido informado pelo produtor, endereço de e-mail e credenciais de autenticação gerenciadas de forma segura via <em>Firebase Authentication</em>.</li>
+          <li><strong>Dados operacionais da fazenda:</strong> nome da fazenda, cidade/UF, lotes, brincos, pesagens, histórico de GMD e lançamentos financeiros (compras, gastos, vendas/abates e baixas) inseridos voluntariamente por você.</li>
+          <li><strong>Não coletamos:</strong> localização GPS em segundo plano, lista de contatos, microfone, fotos sem ação explícita do usuário ou dados biométricos.</li>
+        </ul>
+      </section>
+
+      <section id="armazenamento">
+        <h2>2. Armazenamento Local (Offline-First) e Backup em Nuvem</h2>
+        <ul>
+          <li><strong>No aparelho (SQLite local):</strong> todos os registros da fazenda ficam gravados localmente em banco de dados SQLite para garantir operação integral no curral sem conexão com a internet.</li>
+          <li><strong>Na nuvem (Cloud Firestore):</strong> ao criar ou vincular sua conta, seus dados são sincronizados de forma isolada sob seu identificador exclusivo (<code>users/{uid}/fazendas/...</code>) no Google Cloud Firestore, protegidos por criptografia em trânsito (TLS) e em repouso, com regras de segurança (<code>firestore.rules</code>) que restringem leitura e escrita exclusivamente ao titular autenticado.</li>
+          <li><strong>Reinstalação limpa:</strong> o backup automático de sistema do Android (<code>allowBackup</code>) é desativado para garantir que a desinstalação do app não mantenha cópias locais inesperadas no aparelho.</li>
+        </ul>
+      </section>
+
+      <section id="compartilhamento">
+        <h2>3. Compartilhamento e Operadores de Infraestrutura</h2>
+        <div class="callout callout-green">
+          <div class="callout-title">
+            <span>🔒</span> Seus Dados de Rebanho Nunca São Vendidos
+          </div>
+          Nós <strong>não vendemos, alugamos ou compartilhamos</strong> os dados da sua fazenda, rebanho, pesagens ou financeiro com terceiros, corretores, frigoríficos, revendas ou redes de anúncios.
+        </div>
+        <p>
+          Os dados transitam exclusivamente pela infraestrutura do <strong>Google Firebase</strong> (Firebase Authentication e Cloud Firestore), atuando como operador de nuvem para prover autenticação segura e backup da sua própria conta.
+        </p>
+      </section>
+
+      <section id="exclusao">
+        <h2>4. Retenção e Exclusão Total de Conta e Dados</h2>
+        <div class="callout callout-rose">
+          <div class="callout-title">
+            <span>🗑️</span> Como Excluir Sua Conta e Todos os Dados Permanentemente
+          </div>
+          <p style="margin-bottom: 8px;">
+            <strong>Diretamente pelo aplicativo (efeito imediato):</strong>
+          </p>
+          <ol style="margin-bottom: 10px; padding-left: 20px;">
+            <li>Abra o menu lateral do aplicativo BRETE e acesse <strong>Conta e Backup</strong>.</li>
+            <li>Toque em <strong>Excluir conta e todos os dados</strong>.</li>
+            <li>Confirme sua senha atual para validar sua identidade e toque em <strong>Excluir tudo</strong>.</li>
+          </ol>
+          <p style="margin-bottom: 8px;">
+            <strong>O que é apagado:</strong> todos os documentos e subcoleções da sua conta no Cloud Firestore (<code>users/{uid}</code>), sua credencial no Firebase Authentication e todo o banco de dados local (SQLite e preferências) do aparelho, de forma irreversível e sem período de retenção oculta.
+          </p>
+          <p style="margin-bottom: 0;">
+            <strong>Alternativa via e-mail (caso não tenha mais acesso ao aparelho):</strong> envie uma solicitação a partir do e-mail cadastrado para <a href="mailto:felipe.m.laurindo@gmail.com?subject=Exclus%C3%A3o%20de%20Conta%20-%20BRETE" style="color: var(--color-rose); font-weight: 700; text-decoration: underline;">felipe.m.laurindo@gmail.com</a> com o assunto <em>"Exclusão de Conta — BRETE"</em>. A eliminação é processada em até 5 dias úteis.
+          </p>
+        </div>
+      </section>
+
+      <section id="direitos">
+        <h2>5. Seus Direitos como Titular (Art. 18 da LGPD)</h2>
+        <p>A qualquer momento você pode:</p>
+        <ul>
+          <li>Confirmar a existência de tratamento e acessar todos os seus dados diretamente no aplicativo;</li>
+          <li>Corrigir ou editar livremente qualquer registro (fazenda, lote, animal, pesagem ou lançamento financeiro);</li>
+          <li>Exportar seus dados em <strong>JSON</strong> ou relatórios em <strong>PDF</strong> (portabilidade);</li>
+          <li>Eliminar permanentemente sua conta e todos os dados armazenados (nuvem e local).</li>
+        </ul>
+      </section>
+
+      <section id="contato">
+        <h2>6. Controlador e Canal de Contato (DPO / LGPD)</h2>
+        <p>
+          <strong>Controlador:</strong> Felipe Matheus Laurindo de Oliveira (Desenvolvedor Autônomo — Agente de Tratamento de Pequeno Porte nos termos da Resolução CD/ANPD nº 2/2022).<br>
+          <strong>E-mail oficial de privacidade e suporte:</strong> <a href="mailto:felipe.m.laurindo@gmail.com">felipe.m.laurindo@gmail.com</a><br>
+          <strong>Central de Privacidade:</strong> <a href="https://felipematheuslo.github.io/privacidade.html">felipematheuslo.github.io/privacidade.html</a>
+        </p>
+      </section>
+
+    </article>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 BRETE — Felipe Matheus Laurindo de Oliveira. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
